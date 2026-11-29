@@ -63,6 +63,9 @@ function renderServicesOverview() {
           <button class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-600 hover:bg-slate-50 border border-slate-200 transition" data-category="icu">
             BiPAP & Critical Care
           </button>
+          <button class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-600 hover:bg-slate-50 border border-slate-200 transition" data-category="packages">
+            Care Packages
+          </button>
         </div>
       </div>
     </div>

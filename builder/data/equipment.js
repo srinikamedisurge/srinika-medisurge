@@ -190,6 +190,146 @@ const EQUIPMENT = [
       monthly: "₹75,000 / Month"
     },
     dispatchTime: "Immediate ICU emergency dispatch in Lucknow"
+  },
+  {
+    id: "wheelchair",
+    title: "Wheelchair (Foldable, Hospital Grade)",
+    category: "Mobility Support",
+    icon: "fa-wheelchair",
+    iconColor: "text-indigo-600 bg-indigo-50",
+    badge: "Post-Surgery & Elderly Mobility",
+    description: "Sturdy foldable wheelchair with padded seat, footrests and brakes for elderly, post-operative and weak patients who need to move safely around the house or to hospital visits.",
+    specs: [
+      "Foldable steel frame, easy to carry in a car",
+      "Padded seat and backrest, adjustable footrests",
+      "Wheel-lock brakes for safe transfers",
+      "Cleaned and disinfected before every rental"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day delivery in Lucknow"
+  },
+  {
+    id: "walker",
+    title: "Walker & Walking Stick Support",
+    category: "Mobility Support",
+    icon: "fa-person-walking-with-cane",
+    iconColor: "text-lime-600 bg-lime-50",
+    badge: "Safe Walking After Surgery",
+    description: "Height-adjustable foldable walkers for patients relearning to walk after knee or hip surgery, fractures, stroke or long illness. Physiotherapist can set the height and show the right way to use it.",
+    specs: [
+      "Height-adjustable lightweight aluminium frame",
+      "Non-slip rubber tips for safer steps",
+      "Foldable for easy storage at home",
+      "Fitting and use demonstration on request"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day delivery in Lucknow"
+  },
+  {
+    id: "commode-chair",
+    title: "Commode Chair (Toilet Seat Chair)",
+    category: "Bedridden & Elderly Hygiene",
+    icon: "fa-toilet",
+    iconColor: "text-amber-600 bg-amber-50",
+    badge: "Dignity & Safety",
+    description: "Commode chair with removable bucket and armrests for elderly or weak patients who cannot walk to the bathroom safely. Reduces fall risk and makes toileting easier for the caregiver.",
+    specs: [
+      "Sturdy armrests and backrest for safe sitting",
+      "Removable bucket with lid",
+      "Height-adjustable legs with non-slip tips",
+      "Can also be used over a regular toilet"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day delivery in Lucknow"
+  },
+  {
+    id: "air-mattress",
+    title: "Anti-Bedsore Air Mattress with Pump",
+    category: "Bedsore Prevention",
+    icon: "fa-bed",
+    iconColor: "text-cyan-600 bg-cyan-50",
+    badge: "Pressure Sore Prevention",
+    description: "Alternating-pressure air mattress with a quiet electric pump. It keeps shifting pressure points under the body so bedridden patients are less likely to develop bedsores. It supports, but does not replace, regular turning.",
+    specs: [
+      "Alternating air cells powered by a silent pump",
+      "Fits a standard single hospital or home bed",
+      "Wipe-clean waterproof surface",
+      "Nurse can show the family correct setup and turning schedule"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day setup in Lucknow"
+  },
+  {
+    id: "nebulizer-machine",
+    title: "Nebulizer Machine (Compressor Type)",
+    category: "Respiratory Care",
+    icon: "fa-lungs",
+    iconColor: "text-teal-600 bg-teal-50",
+    badge: "Breathing Treatment at Home",
+    description: "Compressor nebulizer with adult and child masks for patients whose doctor has prescribed regular nebulization. Rent it for a short illness instead of buying. Medicines are used only as prescribed by the doctor.",
+    specs: [
+      "Compressor nebulizer with adult and paediatric masks",
+      "Fresh mask and chamber supplied for each rental",
+      "Usage demonstration for the family",
+      "Cleaning and disinfection after every use"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day delivery in Lucknow"
+  },
+  {
+    id: "pulse-oximeter",
+    title: "Pulse Oximeter & BP Monitor Kit",
+    category: "Home Vitals Monitoring",
+    icon: "fa-heart-pulse",
+    iconColor: "text-rose-600 bg-rose-50",
+    badge: "SpO2, Pulse & BP at Home",
+    description: "Fingertip pulse oximeter with a digital BP monitor so the family can track oxygen level, pulse and blood pressure between doctor visits. Useful during recovery from chest infections, COVID-like illness or after hospital discharge.",
+    specs: [
+      "Fingertip pulse oximeter (SpO2 and pulse rate)",
+      "Automatic digital upper-arm BP monitor",
+      "Reading chart and a short how-to-use guide",
+      "Nurse or doctor can interpret readings on call"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day delivery in Lucknow"
+  },
+  {
+    id: "portable-oxygen-concentrator",
+    title: "Portable Oxygen Concentrator",
+    category: "Oxygen on the Move",
+    icon: "fa-wind",
+    iconColor: "text-sky-600 bg-sky-50",
+    badge: "Battery Powered • Travel Friendly",
+    description: "Compact battery-operated oxygen concentrator for patients who are advised oxygen and need to travel for hospital visits, dialysis sessions or family events. Flow setting is decided only by the treating doctor.",
+    specs: [
+      "Lightweight with rechargeable battery and carry bag",
+      "Works on mains and car charger as well",
+      "Nasal cannula included",
+      "Technician explains setup, charging and alarms"
+    ],
+    pricing: "Rental on request + Conveyance fees (Pick & Drop)",
+    dailyRate: "On request",
+    monthlyRate: "On request",
+    rates: { daily: "On request", weekly: "On request", monthly: "On request" },
+    dispatchTime: "Same-day delivery in Lucknow"
   }
 ];
 

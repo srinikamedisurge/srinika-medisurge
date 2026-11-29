@@ -283,8 +283,8 @@ registerSitemap("/doctors/", "0.8", "monthly");
 
 // 5. EQUIPMENT PAGE
 const equipmentHtml = renderMasterLayout({
-  title: "Medical Equipment Rental & Support at Home Lucknow | BiPAP",
-  metaDescription: "Hospital-grade medical equipment for rent & home setup in Lucknow: BiPAP machines, 5L/10L oxygen concentrators, infusion pumps & multi-para monitors. Call +91 96530 01359.",
+  title: "Medical Equipment on Rent in Lucknow | BiPAP, Oxygen, Bed",
+  metaDescription: "Medical equipment on rent in Lucknow: BiPAP, oxygen concentrators, hospital beds, wheelchairs, walkers, air mattresses and nebulizers. Call +91 96530 01359.",
   canonicalUrl: "/equipment/",
   currentPath: "/equipment/",
   breadcrumbs: [

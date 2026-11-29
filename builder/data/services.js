@@ -1010,4 +1010,4 @@ const SERVICES = [
   }
 ];
 
-module.exports = SERVICES;
+module.exports = SERVICES.concat(require('./services_new.js'));
