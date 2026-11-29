@@ -99,8 +99,38 @@ const LANG_PAIRS = [
   ["post-surgery-wound-dressing-at-home", "ghar-par-ghav-ki-dressing-kaise-karein"],
   ["how-to-choose-home-nurse-attendant-lucknow", "ghar-par-nurse-lucknow-kaise-book-karein"],
   ["doorstep-doctor-visit-vs-hospital-opd-elderly", "ghar-par-doctor-kaise-bulayein-lucknow"],
-  ["winter-care-elderly-lucknow-cold-chest-infection", "buzurgon-ki-dekhbhal-ghar-par-lucknow"]
+  ["winter-care-elderly-lucknow-cold-chest-infection", "buzurgon-ki-dekhbhal-ghar-par-lucknow"],
+  ["how-to-use-pulse-oximeter-at-home-correctly", "pulse-oximeter-ghar-par-kaise-use-karein"],
+  ["oxygen-concentrator-at-home-safety-lucknow", "oxygen-concentrator-ghar-par-sawdhaniyan"],
+  ["bp-and-sugar-monitoring-at-home-for-elderly", "bp-sugar-ghar-par-check-buzurg"]
 ];
+
+// Free tools that sit next to a guide (shown as a "try the free tool" box).
+const TOOL_INFO = {
+  "vitals-checker": { name: "Vitals Reference Checker", nameHi: "वाइटल्स रेफरेंस चेकर", d: "Compare SpO2, pulse, BP, temperature and sugar readings with common adult ranges.", dHi: "SpO2, नब्ज़, BP, तापमान और शुगर की रीडिंग को सामान्य सीमा से मिलाएँ।", icon: "fa-heart-pulse" },
+  "bedsore-risk-checker": { name: "Bedsore Risk Checker", nameHi: "बेडसोर रिस्क चेकर", d: "Nine quick questions to see how closely the skin needs watching.", dHi: "नौ सवालों में जानें कि त्वचा पर कितना ध्यान देना है।", icon: "fa-bed-pulse" },
+  "home-care-needs-finder": { name: "Home Care Needs Finder", nameHi: "होम केयर नीड्स फ़ाइंडर", d: "Nurse, attendant, physio or doctor? See what fits your patient.", dHi: "नर्स, अटेंडेंट, फ़िज़ियो या डॉक्टर? देखें मरीज़ को क्या चाहिए।", icon: "fa-user-nurse" },
+  "bmi-calculator": { name: "BMI Calculator (Indian cut-offs)", nameHi: "BMI कैलकुलेटर", d: "Find BMI and healthy weight range using Indian cut-offs.", dHi: "भारतीय मानकों से BMI और स्वस्थ वज़न जानें।", icon: "fa-weight-scale" }
+};
+// Older posts get their free tool here, so their data files stay untouched.
+const TOOLS_FOR_OLDER_POSTS = {
+  "bedsore-prevention-bedridden-patient-home": ["bedsore-risk-checker"],
+  "bistar-par-pade-mareez-ki-dekhbhal-ghar-par": ["bedsore-risk-checker"],
+  "stroke-patient-care-at-home-first-weeks": ["home-care-needs-finder"],
+  "hospital-discharge-home-care-checklist": ["home-care-needs-finder"],
+  "gda-vs-nurse-vs-attendant-home-care": ["home-care-needs-finder"],
+  "how-to-choose-home-nurse-attendant-lucknow": ["home-care-needs-finder"],
+  "ghar-par-nurse-lucknow-kaise-book-karein": ["home-care-needs-finder"],
+  "when-is-bipap-oxygen-support-needed-at-home": ["vitals-checker"],
+  "winter-care-elderly-lucknow-cold-chest-infection": ["vitals-checker"],
+  "buzurgon-ki-dekhbhal-ghar-par-lucknow": ["vitals-checker"],
+  "doorstep-doctor-visit-vs-hospital-opd-elderly": ["vitals-checker"],
+  "dengue-fever-care-at-home-lucknow": ["vitals-checker"]
+};
+function relatedToolsOf(post) {
+  const slugs = post.relatedTools || TOOLS_FOR_OLDER_POSTS[post.slug] || [];
+  return slugs.map(s => ({ slug: s, ...TOOL_INFO[s] })).filter(t => t.name);
+}
 function otherLanguagePost(post) {
   for (const [en, hi] of LANG_PAIRS) {
     if (post.slug === en) return POSTS_BY_DATE.find(p => p.slug === hi) || null;
@@ -111,6 +141,7 @@ function otherLanguagePost(post) {
 
 function renderBlogPost(post) {
   const T = post.lang === 'hi-IN' ? HI : EN;
+  const isHi = post.lang === 'hi-IN';
   return `
     <article class="py-12 sm:py-16 bg-white">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -166,6 +197,23 @@ function renderBlogPost(post) {
               <span class="font-bold text-slate-900 group-hover:text-sky-700">${otherLanguagePost(post).title}</span>
             </span>
           </a>
+        ` : ''}
+
+        ${relatedToolsOf(post).length > 0 ? `
+          <div class="mt-8 p-5 rounded-2xl bg-emerald-50 border border-emerald-200">
+            <p class="text-[11px] font-bold text-emerald-700 uppercase mb-3"><i class="fa-solid fa-calculator mr-1"></i> ${isHi ? 'मुफ़्त टूल आज़माएँ' : 'Try the free tool'}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${relatedToolsOf(post).map(t => `
+                <a href="/tools/${t.slug}/" class="p-4 rounded-xl bg-white hover:bg-emerald-100/50 border border-emerald-100 transition block group">
+                  <span class="text-sm font-bold text-slate-900 group-hover:text-emerald-700 block mb-1"><i class="fa-solid ${t.icon} mr-2 text-emerald-600"></i>${isHi ? t.nameHi : t.name}</span>
+                  <span class="text-xs text-slate-500">${isHi ? t.dHi : t.d}</span>
+                </a>`).join('')}
+              <a href="/tools/home-care-guide/" class="p-4 rounded-xl bg-white hover:bg-emerald-100/50 border border-emerald-100 transition block group">
+                <span class="text-sm font-bold text-slate-900 group-hover:text-emerald-700 block mb-1"><i class="fa-solid fa-file-pdf mr-2 text-emerald-600"></i>${isHi ? 'मुफ़्त होम केयर गाइड (प्रिंट करें)' : 'Free printable Home Care Guide'}</span>
+                <span class="text-xs text-slate-500">${isHi ? 'डिस्चार्ज चेकलिस्ट, रोज़ का रूटीन और ज़रूरी नंबर।' : 'Discharge checklist, daily routine and emergency numbers.'}</span>
+              </a>
+            </div>
+          </div>
         ` : ''}
 
         <!-- FAQs Section for Blog Post -->

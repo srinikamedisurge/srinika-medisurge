@@ -15,6 +15,7 @@ function renderSitemapPage() {
     { title: "Areas We Serve", url: "/areas/", desc: "Locality coverage and rapid response times across Lucknow." },
     { title: "Charges & Quotes", url: "/pricing/", desc: "All services and equipment, with the exact price shared on WhatsApp or call." },
     { title: "Patient Reviews", url: "/reviews/", desc: "Genuine patient testimonials and verified clinical care stories." },
+    { title: "Free Health Tools", url: "/tools/", desc: "Vitals checker, BMI calculator, bedsore risk checker, home care needs finder and a printable care guide." },
     { title: "Healthcare Blog", url: "/blog/", desc: "Clinical advice, elderly care guidance, and procedure protocols." },
     { title: "Book Medical Visit", url: "/book/", desc: "Online doctor video consultations and doorstep visit scheduling." },
     { title: "Contact & Clinic Location", url: "/contact/", desc: "Clinic address in Gomti Nagar, helpline phone numbers, and WhatsApp." },

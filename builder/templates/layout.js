@@ -167,6 +167,7 @@ function renderMasterLayout({
     { name: "Areas", url: "/areas/" },
     { name: "Pricing", url: "/pricing/" },
     { name: "Reviews", url: "/reviews/" },
+    { name: "Free Tools", url: "/tools/" },
     { name: "Blog", url: "/blog/" },
     { name: "Contact", url: "/contact/" }
   ];
@@ -413,6 +414,9 @@ function renderMasterLayout({
           <a href="/reviews/" class="px-2.5 py-1.5 rounded-lg transition ${currentPath === '/reviews/' ? 'text-sky-600 font-bold bg-sky-50' : 'hover:text-sky-600 hover:bg-slate-50'}">
             Reviews
           </a>
+          <a href="/tools/" class="px-2.5 py-1.5 rounded-lg transition ${currentPath.startsWith('/tools') ? 'text-sky-600 font-bold bg-sky-50' : 'hover:text-sky-600 hover:bg-slate-50'}">
+            Free Tools
+          </a>
           <a href="/blog/" class="px-2.5 py-1.5 rounded-lg transition ${currentPath.startsWith('/blog') ? 'text-sky-600 font-bold bg-sky-50' : 'hover:text-sky-600 hover:bg-slate-50'}">
             Blog
           </a>
@@ -597,6 +601,7 @@ function renderMasterLayout({
             <li><a href="/pricing/" class="hover:text-sky-400 transition">Charges & Quotes</a></li>
             <li><a href="/reviews/" class="hover:text-sky-400 transition">Patient Reviews & Stories</a></li>
             <li><a href="/blog/" class="hover:text-sky-400 transition">Healthcare Blog & Guides</a></li>
+            <li><a href="/tools/" class="hover:text-sky-400 transition">Free Health Tools & Care Guide</a></li>
             <li><a href="/book/" class="hover:text-sky-400 transition">Book Doorstep Visit</a></li>
             <li><a href="/contact/" class="hover:text-sky-400 transition">Contact & Map Directions</a></li>
             <li><a href="/careers/" class="hover:text-sky-400 transition">Careers – We're Hiring GDA Staff</a></li>

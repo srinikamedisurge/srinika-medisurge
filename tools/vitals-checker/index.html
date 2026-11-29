@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Vitals Checker: SpO2, BP, Pulse, Sugar Normal Range</title>
+  <meta name="description" content="Free vitals checker: enter SpO2, pulse, BP, temperature and blood sugar to see normal vs high or low ranges and when to call a doctor. Srinika Lucknow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://srinikamedisurge.in/tools/vitals-checker/">
+
+  
+  <!-- Google Search Console Verification -->
+  <meta name="google-site-verification" content="ONoqlJnFJdarJCMS-sXYtBwhWBmaCaDP1jOxYsOmnVs" />
+  
+
+  <!-- Geo Local SEO Meta Tags (Lucknow, Uttar Pradesh) -->
+  <meta name="geo.region" content="IN-UP">
+  <meta name="geo.placename" content="Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010">
+  <meta name="geo.position" content="26.8467;80.9462">
+  <meta name="ICBM" content="26.8467, 80.9462">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Srinika Medisurge">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://srinikamedisurge.in/tools/vitals-checker/">
+  <meta property="og:title" content="Vitals Checker: SpO2, BP, Pulse, Sugar Normal Range">
+  <meta property="og:description" content="Free vitals checker: enter SpO2, pulse, BP, temperature and blood sugar to see normal vs high or low ranges and when to call a doctor. Srinika Lucknow.">
+  <meta property="og:image" content="https://srinikamedisurge.in/assets/images/logo.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vitals Checker: SpO2, BP, Pulse, Sugar Normal Range">
+  <meta name="twitter:description" content="Free vitals checker: enter SpO2, pulse, BP, temperature and blood sugar to see normal vs high or low ranges and when to call a doctor. Srinika Lucknow.">
+  <meta name="twitter:image" content="https://srinikamedisurge.in/assets/images/logo.png">
+
+  <!-- Official Brand Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="192x192" href="/assets/images/logo-192.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0e7490">
+
+  <!-- Google Fonts Preconnect & Display Swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons (Deferred / Non-blocking) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+
+  <!-- Custom Stylesheet (Local Root Relative) -->
+  <link rel="stylesheet" href="/assets/css/custom.css">
+
+  <!-- Tailwind CSS, precompiled (npm run build:css, config in tailwind.config.js) -->
+  <link rel="stylesheet" href="/assets/css/tailwind.css?v=9eb3a830">
+
+  <!-- Schema: Sitewide MedicalBusiness / LocalBusiness -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": [
+    "MedicalBusiness",
+    "EmergencyService",
+    "LocalBusiness"
+  ],
+  "@id": "https://srinikamedisurge.in/#organization",
+  "name": "Srinika Medisurge",
+  "alternateName": "Srinika Doorstep Healthcare Lucknow",
+  "url": "https://srinikamedisurge.in",
+  "logo": "https://srinikamedisurge.in/assets/images/logo.png",
+  "image": "https://srinikamedisurge.in/assets/images/logo.png",
+  "hasMap": "https://share.google/xOFCwF7mYkANqIxis",
+  "telephone": "+919653001359",
+  "priceRange": "₹₹",
+  "currenciesAccepted": "INR",
+  "paymentAccepted": "Cash, UPI, Online Transfer, Razorpay",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kaushal Puri Rd, Khargapur, Gomti Nagar",
+    "addressLocality": "Lucknow",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "226010",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 26.8467,
+    "longitude": 80.9462
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "medicalSpecialty": [
+    "Nursing",
+    "Emergency",
+    "Physiotherapy",
+    "HomeHealthcare"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/share/1BajYwmrsG/",
+    "https://www.instagram.com/srinika_medisurge/",
+    "https://share.google/xOFCwF7mYkANqIxis"
+  ]
+}
+  </script>
+
+  
+  <!-- Schema: BreadcrumbList -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free Tools","item":"https://srinikamedisurge.in/tools/"},{"@type":"ListItem","position":2,"name":"Vitals Reference Checker","item":"https://srinikamedisurge.in/tools/vitals-checker/"}]}
+  </script>
+  
+
+  
+  <!-- Schema: Page Specific -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://srinikamedisurge.in/tools/vitals-checker/#tool",
+      "name": "Vitals Reference Checker",
+      "url": "https://srinikamedisurge.in/tools/vitals-checker/",
+      "description": "Free vitals checker: enter SpO2, pulse, BP, temperature and blood sugar to see normal vs high or low ranges and when to call a doctor. Srinika Lucknow.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any (web browser)",
+      "inLanguage": "en-IN",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "publisher": {
+        "@id": "https://srinikamedisurge.in/#organization"
+      }
+    },
+    {
+      "@type": "MedicalWebPage",
+      "name": "Vitals Reference Checker",
+      "url": "https://srinikamedisurge.in/tools/vitals-checker/",
+      "audience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Piyush Saxena",
+        "jobTitle": "Founder",
+        "url": "https://srinikamedisurge.in/doctors/"
+      }
+    }
+  ]
+}
+  </script>
+  
+
+  
+  <!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SFPLGFHD1X"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: analytics on by default, switched off if the visitor chose "Essential only".
+    var __c = 'granted'; try { if (localStorage.getItem('srinika_consent') === 'essential') __c = 'denied'; } catch (e) {}
+    gtag('consent', 'default', { analytics_storage: __c, ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    gtag('config', 'G-SFPLGFHD1X');
+  </script>
+  
+
+  
+
+  
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white flex flex-col min-h-screen">
+
+  <!-- ================= TOP EMERGENCY & ANNOUNCEMENT BAR ================= -->
+  <div class="bg-gradient-to-r from-medical-navy via-brand-900 to-medical-teal text-white text-xs py-2 px-4 shadow-sm border-b border-sky-900/50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3 overflow-x-auto no-scrollbar">
+      <div class="flex items-center gap-2 font-medium shrink-0">
+        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500 text-white animate-pulse">
+          <i class="fa-solid fa-circle-check mr-1 text-[8px]"></i> 24/7 ACTIVE
+        </span>
+        <span class="text-slate-200 text-xs hidden md:inline">Doorstep Medical & Nursing Care in Gomti Nagar & Lucknow</span>
+        <a href="https://share.google/xOFCwF7mYkANqIxis" target="_blank" rel="noopener noreferrer" class="hidden xl:inline-flex items-center text-slate-300 hover:text-white transition ml-2" title="View on Google Maps">
+          <i class="fa-solid fa-location-dot text-emerald-400 mr-1"></i> Kaushal Puri Rd, Khargapur, Gomti Nagar
+        </a>
+      </div>
+
+      <div class="flex items-center gap-3 sm:gap-4 text-xs font-semibold shrink-0 ml-auto">
+        
+        <a href="https://www.facebook.com/share/1BajYwmrsG/" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center text-slate-300 hover:text-white transition" aria-label="Visit Srinika Medisurge on Facebook">
+          <i class="fa-brands fa-facebook-f mr-1"></i> Facebook
+        </a>
+        
+        <a href="https://www.instagram.com/srinika_medisurge/" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center text-slate-300 hover:text-white transition" aria-label="Visit Srinika Medisurge on Instagram">
+          <i class="fa-brands fa-instagram mr-1"></i> Instagram
+        </a>
+        <a href="/careers/" class="hidden md:inline-flex items-center text-sky-300 hover:text-white transition whitespace-nowrap">
+          <i class="fa-solid fa-user-nurse mr-1"></i> We're Hiring
+        </a>
+        <a href="tel:9653001359" class="inline-flex items-center text-amber-300 hover:text-amber-200 transition font-bold whitespace-nowrap">
+          <i class="fa-solid fa-phone-volume mr-1.5"></i> +91 96530 01359
+        </a>
+        <a href="https://wa.me/919653001359?text=Namaste%20Dr.%20Piyush%2C%20I%20need%20home%20medical%20care%20in%20Lucknow" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-emerald-300 hover:text-emerald-200 transition whitespace-nowrap">
+          <i class="fa-brands fa-whatsapp text-sm mr-1"></i> Quick WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="sticky top-0 z-50 glass-nav transition-all duration-300 h-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full">
+      <div class="flex items-center justify-between h-full gap-2 sm:gap-4">
+        
+        <!-- Brand Logo & Name Single Row -->
+        <a href="/" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none focus:ring-2 focus:ring-sky-500 rounded-lg p-1 shrink-0">
+          <img src="https://srinikamedisurge.in/assets/images/logo.png" alt="Srinika Medisurge Logo" width="52" height="52" class="h-11 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+          <div class="leading-tight">
+            <span class="text-lg sm:text-xl xl:text-2xl font-extrabold text-slate-900 tracking-tight whitespace-nowrap block font-heading group-hover:text-brand-600 transition">
+              Srinika <span class="text-gradient">Medisurge</span>
+            </span>
+            <span class="text-[10px] font-semibold text-slate-500 tracking-wider uppercase whitespace-nowrap hidden sm:block">
+              Doorstep Healthcare • Lucknow
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation: 8 Items + Equipment dropdown under Services -->
+        <nav class="hidden min-[1100px]:flex items-center gap-1 xl:gap-2 text-sm font-semibold text-slate-700" aria-label="Main Navigation">
+          <a href="/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Home
+          </a>
+
+          <!-- Services with Equipment Submenu -->
+          <div class="relative group">
+            <a href="/services/" class="px-2.5 py-1.5 rounded-lg transition inline-flex items-center gap-1 hover:text-sky-600 hover:bg-slate-50">
+              <span>Services</span>
+              <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-sky-600 transition"></i>
+            </a>
+            <div class="absolute left-0 top-full pt-1.5 hidden group-hover:block z-50">
+              <div class="w-56 bg-white rounded-xl shadow-xl border border-slate-200 py-2">
+                <a href="/services/" class="block px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-600">
+                  <i class="fa-solid fa-list-ul mr-2 text-sky-500"></i> All Doorstep Services
+                </a>
+                <a href="/conditions/" class="block px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-600">
+                  <i class="fa-solid fa-hand-holding-heart mr-2 text-sky-500"></i> Care by Condition
+                </a>
+                <a href="/services/online-doctor-consultation/" class="block px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-600">
+                  <i class="fa-solid fa-video mr-2 text-sky-500"></i> Online Consultation
+                </a>
+                <a href="/equipment/" class="block px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-600 border-t border-slate-100">
+                  <i class="fa-solid fa-lungs mr-2 text-rose-500"></i> Medical Equipment (BiPAP)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="/doctors/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Doctors
+          </a>
+          <a href="/areas/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Areas
+          </a>
+          <a href="/pricing/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Pricing
+          </a>
+          <a href="/reviews/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Reviews
+          </a>
+          <a href="/tools/" class="px-2.5 py-1.5 rounded-lg transition text-sky-600 font-bold bg-sky-50">
+            Free Tools
+          </a>
+          <a href="/blog/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Blog
+          </a>
+          <a href="/contact/" class="px-2.5 py-1.5 rounded-lg transition hover:text-sky-600 hover:bg-slate-50">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Right Side Desktop CTAs: Guaranteed Non-Wrapping -->
+        <div class="hidden sm:flex items-center gap-2 xl:gap-3 shrink-0 whitespace-nowrap">
+          <a href="tel:9653001359" class="hidden xl:flex items-center gap-2 text-xs font-bold text-slate-700 hover:text-sky-600 px-3 py-2 border border-slate-200 rounded-xl hover:border-sky-300 transition shrink-0 whitespace-nowrap">
+            <i class="fa-solid fa-phone text-sky-600"></i>
+            <span>+91 96530 01359</span>
+          </a>
+
+          <a href="/book/" class="inline-flex items-center gap-2 bg-gradient-to-r from-brand-600 to-medical-teal hover:from-brand-700 hover:to-teal-700 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm hover:shadow-md transition transform active:scale-95 shrink-0 whitespace-nowrap">
+            <i class="fa-solid fa-calendar-check text-xs"></i>
+            <span>Book Visit</span>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button (< 1100px) -->
+        <div class="flex items-center min-[1100px]:hidden shrink-0">
+          <a href="/book/" class="mr-2 hidden sm:inline-flex items-center bg-sky-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg shrink-0 whitespace-nowrap">
+            Book
+          </a>
+          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500" aria-label="Toggle mobile menu" aria-expanded="false">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden min-[1100px]:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 shadow-xl transition-all">
+      <nav class="flex flex-col space-y-1.5" aria-label="Mobile Navigation">
+        
+            <a href="/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Home
+            </a>
+          
+            <a href="/services/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Services
+            </a>
+          
+            <a href="/doctors/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Doctors
+            </a>
+          
+            <a href="/equipment/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Equipment
+            </a>
+          
+            <a href="/areas/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Areas
+            </a>
+          
+            <a href="/pricing/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Pricing
+            </a>
+          
+            <a href="/reviews/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Reviews
+            </a>
+          
+            <a href="/tools/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Free Tools
+            </a>
+          
+            <a href="/blog/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Blog
+            </a>
+          
+            <a href="/contact/" class="px-3 py-2 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-600">
+              Contact
+            </a>
+          
+      </nav>
+
+      <div class="mt-5 pt-4 border-t border-slate-100 flex flex-col gap-2.5">
+        <a href="/book/" class="w-full py-3 bg-gradient-to-r from-brand-600 to-medical-teal text-white font-bold text-center rounded-xl shadow-sm flex items-center justify-center gap-2">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>Book Doorstep Visit / Consultation</span>
+        </a>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="tel:9653001359" class="py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs rounded-xl text-center flex items-center justify-center gap-1.5" aria-label="Call clinic">
+            <i class="fa-solid fa-phone text-sky-600"></i>
+            <span>Call Doctor</span>
+          </a>
+          <a href="https://wa.me/919653001359?text=Namaste%20Dr.%20Piyush%2C%20I%20need%20home%20medical%20care%20in%20Lucknow" target="_blank" rel="noopener noreferrer" class="py-2.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-xs rounded-xl text-center flex items-center justify-center gap-1.5" aria-label="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp text-emerald-600"></i>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+    <nav class="bg-slate-100/80 border-b border-slate-200 py-2.5 px-4 text-xs text-slate-600" aria-label="Breadcrumb">
+      <div class="max-w-7xl mx-auto flex items-center flex-wrap gap-2">
+        <a href="/" class="hover:text-sky-600 transition flex items-center gap-1">
+          <i class="fa-solid fa-house text-slate-400 text-[10px]"></i>
+          <span>Home</span>
+        </a>
+        
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <a href="/tools/" class="hover:text-sky-600 transition truncate max-w-[180px] sm:max-w-none">Free Tools</a>
+          
+              <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+              <span class="text-slate-900 font-semibold truncate max-w-[240px] sm:max-w-none" aria-current="page">Vitals Reference Checker</span>
+            
+      </div>
+    </nav>
+  
+
+  <!-- Main Page Content -->
+  <main class="flex-grow">
+    
+    <div class="bg-gradient-to-b from-brand-50 to-white py-12 sm:py-16 border-b border-slate-200">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-xs font-bold text-sky-700 uppercase tracking-wider bg-sky-100 px-3.5 py-1.5 rounded-full border border-sky-200">Free Tool</span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-heading mt-4 mb-4">Vitals Reference Checker: SpO2, Pulse, BP, Temperature, Sugar</h1>
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed">Type in the readings from your pulse oximeter, BP machine, thermometer and glucometer to see where each one sits against common adult reference ranges.</p>
+      </div>
+    </div>
+
+    <div class="py-10 sm:py-14 bg-slate-50">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          
+      <p class="text-sm text-slate-600 mb-5">Fill only the readings you have. Adults only (not for children or pregnancy).</p>
+      <form class="grid grid-cols-2 gap-4" onsubmit="return false;">
+        <div><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-spo2">SpO2 (%)</label><input id="v-spo2" type="number" inputmode="decimal" step="1" min="50" max="100" placeholder="e.g. 97" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></div>
+        <div><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-pulse">Pulse (beats/min)</label><input id="v-pulse" type="number" inputmode="decimal" step="1" min="20" max="220" placeholder="e.g. 78" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></div>
+        <div><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-sys">BP upper / systolic</label><input id="v-sys" type="number" inputmode="decimal" step="1" min="50" max="280" placeholder="e.g. 120" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></div>
+        <div><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-dia">BP lower / diastolic</label><input id="v-dia" type="number" inputmode="decimal" step="1" min="30" max="180" placeholder="e.g. 80" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></div>
+        <div><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-temp">Temperature (&deg;C)</label><input id="v-temp" type="number" inputmode="decimal" step="0.1" min="30" max="44" placeholder="e.g. 37.0" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></div>
+        <div><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-sugar">Blood sugar (mg/dL)</label><input id="v-sugar" type="number" inputmode="decimal" step="1" min="20" max="700" placeholder="e.g. 110" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></div>
+        <div class="col-span-2"><label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5" for="v-stype">Sugar was taken</label>
+          <select id="v-stype" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"><option value="f">Fasting (8+ hours without food)</option><option value="r">Random / after food</option></select></div>
+        <div class="col-span-2"><button type="button" id="v-go" class="px-5 py-3 bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm rounded-xl shadow-sm transition w-full">Check readings</button></div>
+      </form>
+      <div id="v-out" class="mt-6 space-y-3" role="status" aria-live="polite"></div>
+      <script>
+      (function(){
+        var G='bg-emerald-50 border-emerald-300 text-emerald-900', A='bg-amber-50 border-amber-300 text-amber-900', R='bg-rose-50 border-rose-300 text-rose-900';
+        function v(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?null:x;}
+        function card(name,val,tone,msg){return '<div class="rounded-2xl border p-4 '+tone+'"><p class="text-xs font-bold uppercase tracking-wide opacity-70">'+name+'</p><p class="font-extrabold text-lg">'+val+'</p><p class="text-sm mt-1">'+msg+'</p></div>';}
+        function run(){
+          var out=document.getElementById('v-out'), h='', any=false, urgent=false;
+          var s=v('v-spo2'), p=v('v-pulse'), sy=v('v-sys'), di=v('v-dia'), t=v('v-temp'), g=v('v-sugar'), gt=document.getElementById('v-stype').value;
+          if(s!==null){any=true; if(s>=95){h+=card('SpO2',s+'%',G,'In the usual range for most adults.');} else if(s>=92){h+=card('SpO2',s+'%',A,'Slightly low. Recheck after resting, and contact a doctor the same day, particularly if there is cough, fever or breathlessness.');} else {urgent=true;h+=card('SpO2',s+'%',R,'Low. Needs urgent medical attention. If the patient is breathless, drowsy or blue-lipped, call 108 now.');}}
+          if(p!==null){any=true; if(p>=60&&p<=100){h+=card('Pulse',p+' /min',G,'Within the usual resting range (60 to 100).');} else if((p>=50&&p<60)||(p>100&&p<=120)){h+=card('Pulse',p+' /min',A,'Outside the usual resting range. Recheck at rest. Some people, such as athletes or those on certain medicines, run slower. Speak to a doctor if it stays this way or comes with dizziness.');} else {urgent=true;h+=card('Pulse',p+' /min',R,'Very slow or very fast. If there is chest pain, fainting, dizziness or breathlessness, call 108. Otherwise get a doctor to check today.');}}
+          if(sy!==null&&di!==null){any=true; var bp=sy+'/'+di+' mmHg';
+            if(sy>=180||di>=120){urgent=true;h+=card('Blood pressure',bp,R,'Very high. Sit down and rest, recheck in five minutes. If still this high, or if there is headache, chest pain, weakness or vision change, call 108.');}
+            else if(sy<90||di<60){h+=card('Blood pressure',bp,A,'Low. If the patient is dizzy, faint or unusually drowsy, lie down with legs raised and call a doctor.');}
+            else if(sy>=140||di>=90){h+=card('Blood pressure',bp,A,'High. Take readings on a few days and show them to your doctor. Do not change medicines on your own.');}
+            else if(sy>=120||di>=80){h+=card('Blood pressure',bp,A,'A little above ideal. Salt reduction, walking and regular checks help.');}
+            else {h+=card('Blood pressure',bp,G,'In the ideal range.');}}
+          if(t!==null){any=true;
+            if(t>=39.5){urgent=true;h+=card('Temperature',t+' &deg;C',R,'High fever. Get a doctor to see the patient today. Seek emergency care if there is confusion, stiff neck, fits or breathing trouble.');}
+            else if(t>=38){h+=card('Temperature',t+' &deg;C',A,'Fever. Keep the patient hydrated and watch closely. In monsoon months ask a doctor about dengue and typhoid if it lasts more than two days.');}
+            else if(t<35){urgent=true;h+=card('Temperature',t+' &deg;C',R,'Unusually low body temperature. Keep warm and get urgent medical advice.');}
+            else {h+=card('Temperature',t+' &deg;C',G,'No fever.');}}
+          if(g!==null){any=true; var lbl=gt==='f'?'Fasting sugar':'Random sugar';
+            if(g<70){urgent=true;h+=card(lbl,g+' mg/dL',R,'Low sugar. If the patient is awake and can swallow, give a sugary drink, then get a doctor to review. If drowsy or unable to swallow, call 108.');}
+            else if(g>=300){urgent=true;h+=card(lbl,g+' mg/dL',R,'Very high. Contact a doctor today. If there is vomiting, drowsiness, fast breathing or abdominal pain, go to hospital.');}
+            else if(gt==='f'){ if(g<100){h+=card(lbl,g+' mg/dL',G,'In the usual fasting range.');} else if(g<126){h+=card(lbl,g+' mg/dL',A,'Above normal fasting range. Ask your doctor about a diabetes test (HbA1c).');} else {h+=card(lbl,g+' mg/dL',A,'High fasting sugar. Please see a doctor to confirm and plan treatment.');}}
+            else { if(g<140){h+=card(lbl,g+' mg/dL',G,'In the usual range.');} else if(g<200){h+=card(lbl,g+' mg/dL',A,'A little high after food. Ask your doctor about a fasting sugar or HbA1c test.');} else {h+=card(lbl,g+' mg/dL',A,'High. Please see a doctor to confirm and plan treatment.');}}}
+          if(!any){h='<div class="rounded-2xl border p-4 bg-slate-50 border-slate-200 text-slate-700 text-sm">Please enter at least one reading.</div>';}
+          else if(urgent){h='<div class="rounded-2xl border-2 p-4 bg-rose-600 border-rose-700 text-white text-sm font-bold"><i class="fa-solid fa-triangle-exclamation mr-2"></i>One or more readings need prompt attention. Call us on +91 96530 01359 or dial 108 if the patient looks unwell.</div>'+h;}
+          out.innerHTML=h;
+        }
+        document.getElementById('v-go').addEventListener('click',run);
+      })();
+      </script>
+        </div>
+
+        
+      <div class="p-5 bg-amber-50 border-l-4 border-amber-500 rounded-r-xl text-sm text-amber-800 leading-relaxed">
+        <strong class="block text-amber-900 mb-1"><i class="fa-solid fa-triangle-exclamation mr-2"></i>For information only</strong>
+        This tool gives general guidance for adults and does not diagnose any illness or replace a doctor. If the patient has severe breathlessness, chest pain, fainting, confusion, a seizure or heavy bleeding, call <strong>108</strong> or go to the nearest hospital straight away.
+      </div>
+
+        <div class="bg-gradient-to-r from-medical-navy via-brand-900 to-medical-teal text-white rounded-3xl p-7 text-center space-y-3">
+          <h2 class="text-xl font-extrabold font-heading">Want a doctor or nurse to look at this?</h2>
+          <p class="text-slate-200 text-sm max-w-md mx-auto">Our team in Lucknow can visit your home or advise you by phone. Share the result and the patient's history on WhatsApp.</p>
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <a href="https://wa.me/919653001359?text=Namaste%20Dr.%20Piyush%2C%20I%20checked%20the%20patient's%20vitals%20on%20your%20website%20and%20want%20a%20doctor's%20advice." target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm rounded-xl shadow flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp Doctor</span></a>
+            <a href="tel:9653001359" class="px-5 py-3 bg-white/10 hover:bg-white/20 text-white font-bold text-sm rounded-xl border border-white/30">Call +91 96530 01359</a>
+          </div>
+        </div>
+
+        
+        <section>
+          <h2 class="text-2xl font-bold text-slate-900 font-heading mb-4">Frequently Asked Questions</h2>
+          <div class="space-y-3">
+            
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                <button onclick="toggleFaq(this)" type="button" class="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-4 font-bold text-slate-900 text-sm focus:outline-none">
+                  <span>What SpO2 level is normal?</span>
+                  <i class="fa-solid fa-chevron-down faq-icon text-slate-400 text-xs shrink-0 transition-transform"></i>
+                </button>
+                <div class="faq-content px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">In most healthy adults, oxygen saturation (SpO2) on a pulse oximeter is 95% or more. Patients with long-term lung disease such as COPD may run lower, and their doctor sets their own target. A reading below 92% needs medical attention.</div>
+              </div>
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                <button onclick="toggleFaq(this)" type="button" class="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-4 font-bold text-slate-900 text-sm focus:outline-none">
+                  <span>How should I take a reliable pulse oximeter reading?</span>
+                  <i class="fa-solid fa-chevron-down faq-icon text-slate-400 text-xs shrink-0 transition-transform"></i>
+                </button>
+                <div class="faq-content px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">Rest for five minutes, keep the hand warm and still at heart level, remove nail polish, and wait until the number steadies for 20 to 30 seconds. Cold fingers and movement give false low readings.</div>
+              </div>
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                <button onclick="toggleFaq(this)" type="button" class="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-4 font-bold text-slate-900 text-sm focus:outline-none">
+                  <span>Does this tool replace a doctor?</span>
+                  <i class="fa-solid fa-chevron-down faq-icon text-slate-400 text-xs shrink-0 transition-transform"></i>
+                </button>
+                <div class="faq-content px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">No. It only compares numbers with general adult ranges. The same number can mean different things for different patients, so always read results together with symptoms and the patient's doctor's advice.</div>
+              </div>
+          </div>
+        </section>
+
+        
+        <section>
+          <h2 class="text-lg font-bold text-slate-900 font-heading mb-3">Related reading and services</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <a href="/services/doctor-home-visit-lucknow/" class="p-4 rounded-xl bg-white hover:bg-sky-50 border border-slate-200 hover:border-sky-300 transition text-sm font-bold text-slate-900 hover:text-sky-600">Doctor home visit in Lucknow</a><a href="/services/nebulization-vitals-ecg-at-home/" class="p-4 rounded-xl bg-white hover:bg-sky-50 border border-slate-200 hover:border-sky-300 transition text-sm font-bold text-slate-900 hover:text-sky-600">Nebulization, vitals and ECG at home</a><a href="/blog/when-is-bipap-oxygen-support-needed-at-home/" class="p-4 rounded-xl bg-white hover:bg-sky-50 border border-slate-200 hover:border-sky-300 transition text-sm font-bold text-slate-900 hover:text-sky-600">When is BiPAP or oxygen needed at home?</a>
+          </div>
+        </section>
+
+        <p class="text-center text-sm"><a href="/tools/" class="text-sky-600 font-semibold hover:underline"><i class="fa-solid fa-arrow-left mr-1"></i> All free health tools</a></p>
+      </div>
+    </div>
+  
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-900 text-slate-300 pt-16 pb-24 sm:pb-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 pb-12 border-b border-slate-800">
+        
+        <!-- Column 1: Brand & NAP -->
+        <div class="lg:col-span-2 space-y-4">
+          <a href="/" class="inline-flex items-center gap-3">
+            <img src="https://srinikamedisurge.in/assets/images/logo.png" alt="Srinika Medisurge Logo" width="48" height="48" class="h-12 w-auto object-contain bg-white rounded-xl p-1">
+            <span class="text-2xl font-extrabold text-white tracking-tight font-heading">
+              Srinika <span class="text-sky-400">Medisurge</span>
+            </span>
+          </a>
+          <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+            Professional doorstep healthcare and home nursing in Lucknow under the direct clinical guidance of <strong>Dr. Piyush Saxena</strong>. 
+            "All types of care, every step we share • Strong Bonds. Lifelong Care."
+          </p>
+          <div class="space-y-2 text-xs text-slate-400 pt-1">
+            <div class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-emerald-400 mt-1 shrink-0"></i>
+              <span>Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-sky-400 shrink-0"></i>
+              <a href="tel:9653001359" class="hover:text-white transition font-semibold text-slate-200">+91 96530 01359 (24/7 Helpline)</a>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <i class="fa-brands fa-whatsapp text-emerald-400 shrink-0"></i>
+              <a href="https://wa.me/919653001359" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">+91 96530 01359 (Direct WhatsApp)</a>
+            </div>
+            
+          </div>
+
+          <!-- Social Links with proper aria-labels and security attributes -->
+          <div class="flex items-center gap-3 pt-3">
+            
+            <a href="https://www.facebook.com/share/1BajYwmrsG/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-sky-600 text-white flex items-center justify-center transition" aria-label="Visit Srinika Medisurge on Facebook">
+              <i class="fa-brands fa-facebook-f text-sm"></i>
+            </a>
+            
+            <a href="https://www.instagram.com/srinika_medisurge/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-pink-600 text-white flex items-center justify-center transition" aria-label="Visit Srinika Medisurge on Instagram">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a href="https://share.google/xOFCwF7mYkANqIxis" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-emerald-600 text-white flex items-center justify-center transition" aria-label="View Srinika Medisurge on Google Maps">
+              <i class="fa-solid fa-map-location-dot text-sm"></i>
+            </a>
+            <a href="https://share.google/xOFCwF7mYkANqIxis" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-amber-600 text-white text-xs font-semibold flex items-center gap-1.5 transition">
+              <i class="fa-solid fa-star text-amber-400 text-xs"></i>
+              <span>Review on Google</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Core Services -->
+        <div>
+          <p class="text-white font-bold text-sm tracking-wider uppercase mb-4 font-heading">
+            Doorstep Services
+          </p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/services/doctor-home-visit-lucknow/" class="hover:text-sky-400 transition">Doctor Home Visit</a></li>
+            <li><a href="/services/online-doctor-consultation/" class="hover:text-sky-400 transition">Online Doctor Consultation</a></li>
+            <li><a href="/services/home-nursing-lucknow/" class="hover:text-sky-400 transition">Home Nursing Procedures</a></li>
+            <li><a href="/services/patient-attendant-lucknow/" class="hover:text-sky-400 transition">12-Hr / 24-Hr Patient Attendant</a></li>
+            <li><a href="/services/wound-dressing-at-home-lucknow/" class="hover:text-sky-400 transition">Surgical Wound Dressing</a></li>
+            <li><a href="/services/urinary-catheterization-at-home-lucknow/" class="hover:text-sky-400 transition">Urinary Catheterization</a></li>
+            <li><a href="/services/ng-tube-insertion-at-home-lucknow/" class="hover:text-sky-400 transition">Ryle's / NG Tube Insertion</a></li>
+            <li><a href="/services/iv-drip-injection-at-home-lucknow/" class="hover:text-sky-400 transition">IV Drips & Injections</a></li>
+            <li><a href="/services/physiotherapy-at-home-lucknow/" class="hover:text-sky-400 transition">Physiotherapy at Home</a></li>
+            <li><a href="/services/bipap-oxygen-support-at-home-lucknow/" class="hover:text-sky-400 transition">BiPAP & Oxygen Support</a></li>
+            <li><a href="/services/nebulization-vitals-ecg-at-home/" class="hover:text-sky-400 transition">Nebulization Therapy</a></li>
+            <li><a href="/services/" class="text-sky-400 font-bold hover:underline pt-1 inline-block">View All Services →</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Lucknow Areas (Area names only for consistency) -->
+        <div>
+          <p class="text-white font-bold text-sm tracking-wider uppercase mb-4 font-heading">
+            Lucknow Coverage
+          </p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/areas/home-nursing-gomti-nagar/" class="hover:text-sky-400 transition">Gomti Nagar</a></li>
+            <li><a href="/areas/home-nursing-gomti-nagar-extension/" class="hover:text-sky-400 transition">Gomti Nagar Extension</a></li>
+            <li><a href="/areas/home-nursing-vibhuti-khand/" class="hover:text-sky-400 transition">Vibhuti Khand</a></li>
+            <li><a href="/areas/home-nursing-indira-nagar/" class="hover:text-sky-400 transition">Indira Nagar</a></li>
+            <li><a href="/areas/home-nursing-hazratganj/" class="hover:text-sky-400 transition">Hazratganj</a></li>
+            <li><a href="/areas/home-nursing-mahanagar/" class="hover:text-sky-400 transition">Mahanagar</a></li>
+            <li><a href="/areas/home-nursing-aliganj-jankipuram/" class="hover:text-sky-400 transition">Aliganj & Jankipuram</a></li>
+            <li><a href="/areas/home-nursing-shaheed-path-sushant-golf-city/" class="hover:text-sky-400 transition">Sushant Golf City</a></li>
+            <li><a href="/areas/home-nursing-alambagh-ashiyana/" class="hover:text-sky-400 transition">Alambagh & Ashiyana</a></li>
+            <li><a href="/areas/home-nursing-chinhat-kamta/" class="hover:text-sky-400 transition">Chinhat & Kamta</a></li>
+            <li><a href="/areas/" class="text-sky-400 font-bold hover:underline pt-1 inline-block">View All Areas →</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Quick Links & Legal -->
+        <div>
+          <p class="text-white font-bold text-sm tracking-wider uppercase mb-4 font-heading">
+            Company & Trust
+          </p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/about/" class="hover:text-sky-400 transition">About Dr. Piyush Saxena</a></li>
+            <li><a href="/doctors/" class="hover:text-sky-400 transition">Our Specialist Doctors</a></li>
+            <li><a href="/conditions/" class="hover:text-sky-400 transition">Home Care by Condition</a></li>
+            <li><a href="/equipment/" class="hover:text-sky-400 transition">Medical Equipment Rental</a></li>
+            <li><a href="/pricing/" class="hover:text-sky-400 transition">Charges & Quotes</a></li>
+            <li><a href="/reviews/" class="hover:text-sky-400 transition">Patient Reviews & Stories</a></li>
+            <li><a href="/blog/" class="hover:text-sky-400 transition">Healthcare Blog & Guides</a></li>
+            <li><a href="/tools/" class="hover:text-sky-400 transition">Free Health Tools & Care Guide</a></li>
+            <li><a href="/book/" class="hover:text-sky-400 transition">Book Doorstep Visit</a></li>
+            <li><a href="/contact/" class="hover:text-sky-400 transition">Contact & Map Directions</a></li>
+            <li><a href="/careers/" class="hover:text-sky-400 transition">Careers – We're Hiring GDA Staff</a></li>
+            <li class="pt-2 border-t border-slate-800"><a href="/privacy-policy/" class="hover:text-slate-400 transition">Privacy Policy</a></li>
+            <li><a href="/terms-and-conditions/" class="hover:text-slate-400 transition">Terms & Conditions</a></li>
+            <li><a href="/refund-and-cancellation-policy/" class="hover:text-slate-400 transition">Refund & Cancellation</a></li>
+            <li><a href="/medical-disclaimer/" class="hover:text-slate-400 transition">Medical Disclaimer</a></li>
+            <li><a href="/sitemap/" class="hover:text-sky-400 transition font-semibold">HTML Sitemap</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Disclaimer & Copyright (Original Live Wording) -->
+      <div class="pt-8 text-xs text-slate-400 space-y-3">
+        <p class="leading-relaxed">
+          <strong class="text-slate-300">Medical Disclaimer:</strong> For life-threatening trauma requiring immediate surgical operation or ICU ventilation, please call national emergency <strong>108</strong> or visit nearest tertiary hospital.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-slate-800/80">
+          <p class="text-slate-400">© 2026 Srinika Medisurge. All rights reserved. Guided by Dr. Piyush Saxena, Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010.</p>
+          <div class="flex items-center gap-4 text-xs font-medium">
+            <a href="/privacy-policy/" class="text-slate-300 hover:text-white transition">Privacy</a>
+            <a href="/terms-and-conditions/" class="text-slate-300 hover:text-white transition">Terms</a>
+            <a href="/refund-and-cancellation-policy/" class="text-slate-300 hover:text-white transition">Refunds</a>
+            <a href="/medical-disclaimer/" class="text-slate-300 hover:text-white transition">Disclaimer</a>
+            <a href="/sitemap/" class="text-slate-300 hover:text-white transition">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING ACTION BUTTONS (DESKTOP ONLY) ================= -->
+  <div class="hidden sm:flex fixed bottom-6 right-6 z-40 flex-col items-end gap-3 pointer-events-none">
+    
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919653001359?text=Namaste%20Dr.%20Piyush%2C%20I%20need%20home%20medical%20care%20in%20Lucknow" target="_blank" rel="noopener noreferrer" 
+       class="pointer-events-auto w-12 h-12 sm:w-14 sm:h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-emerald-500/30 transition-all transform hover:scale-110 active:scale-95 group relative pulse-glow"
+       aria-label="Direct WhatsApp Chat with Srinika Medisurge">
+      <i class="fa-brands fa-whatsapp text-2xl sm:text-3xl"></i>
+      <span class="absolute right-16 bg-slate-900 text-white text-xs font-semibold px-2.5 py-1 rounded-lg shadow-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 hidden sm:block">
+        Quick WhatsApp
+      </span>
+    </a>
+
+    <!-- Floating Call Doctor -->
+    <a href="tel:+919653001359" 
+       class="pointer-events-auto w-12 h-12 sm:w-14 sm:h-14 bg-sky-600 hover:bg-sky-700 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-sky-600/30 transition-all transform hover:scale-110 active:scale-95 group relative"
+       aria-label="Direct Phone Call to Srinika Medisurge">
+      <i class="fa-solid fa-phone text-lg sm:text-xl"></i>
+      <span class="absolute right-16 bg-slate-900 text-white text-xs font-semibold px-2.5 py-1 rounded-lg shadow-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 hidden sm:block">
+        Call +91 96530 01359
+      </span>
+    </a>
+
+  </div>
+
+  <!-- ================= STICKY MOBILE BOTTOM BAR ================= -->
+  <div class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 px-3 py-2 flex items-center justify-between sm:hidden shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
+    <a href="tel:9653001359" class="flex-1 flex flex-col items-center justify-center text-slate-700 hover:text-sky-600 py-1">
+      <i class="fa-solid fa-phone text-sky-600 text-base mb-0.5"></i>
+      <span class="text-[11px] font-bold">Call Now</span>
+    </a>
+    
+    <a href="https://wa.me/919653001359?text=Namaste%20Dr.%20Piyush%2C%20I%20need%20home%20medical%20care%20in%20Lucknow" target="_blank" rel="noopener noreferrer" class="flex-1 flex flex-col items-center justify-center text-slate-700 hover:text-emerald-600 py-1">
+      <i class="fa-brands fa-whatsapp text-emerald-600 text-lg mb-0.5"></i>
+      <span class="text-[11px] font-bold">WhatsApp</span>
+    </a>
+
+    <a href="/book/" class="flex-1 flex flex-col items-center justify-center bg-gradient-to-r from-brand-600 to-medical-teal text-white py-1.5 px-2 rounded-xl text-center shadow-sm">
+      <i class="fa-solid fa-calendar-check text-xs mb-0.5"></i>
+      <span class="text-[11px] font-extrabold uppercase">Book Visit</span>
+    </a>
+  </div>
+
+  <!-- Cookie notice (analytics only; choice stored in localStorage) -->
+  <style>
+    #cookie-notice{position:fixed;left:12px;right:12px;bottom:84px;z-index:60;max-width:460px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 10px 30px rgba(15,23,42,.18);padding:14px 16px;font-size:12.5px;line-height:1.5;color:#334155}
+    #cookie-notice[hidden]{display:none}
+    #cookie-notice .cn-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+    #cookie-notice button{font-weight:700;font-size:12.5px;border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid #cbd5e1;background:#fff;color:#334155}
+    #cookie-notice button.cn-ok{background:#0369a1;border-color:#0369a1;color:#fff}
+    #cookie-notice a{color:#0369a1;text-decoration:underline}
+    @media (min-width:640px){#cookie-notice{left:16px;bottom:16px}}
+  </style>
+  <div id="cookie-notice" role="dialog" aria-label="Cookie notice" hidden>
+    We use cookies for analytics to understand how this site is used and to improve it. We do not collect your health information through them. <a href="/privacy-policy/">Privacy Policy</a>
+    <div class="cn-row">
+      <button type="button" class="cn-ok" data-consent="accepted">Accept</button>
+      <button type="button" data-consent="essential">Essential only</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var el = document.getElementById('cookie-notice'); if (!el) return;
+      var v = null; try { v = localStorage.getItem('srinika_consent'); } catch (e) {}
+      if (v) return;
+      el.hidden = false;
+      el.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-consent]'); if (!b) return;
+        var choice = b.getAttribute('data-consent');
+        try { localStorage.setItem('srinika_consent', choice); } catch (err) {}
+        if (window.gtag) gtag('consent', 'update', { analytics_storage: choice === 'accepted' ? 'granted' : 'denied' });
+        el.hidden = true;
+      });
+    })();
+  </script>
+
+  <!-- Core JavaScript -->
+  <script src="/assets/js/site-prices.js" defer></script>
+  <script src="/assets/js/tracking.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

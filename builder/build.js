@@ -34,6 +34,7 @@ const {
   render404Page
 } = require('./templates/policy_pages.js');
 const { renderSitemapPage } = require('./templates/sitemap_page.js');
+const { TOOLS, GUIDE, renderToolsHub, renderGuide } = require('./templates/tools_pages.js');
 
 // Root output directory
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -88,6 +89,7 @@ const sitemapEntries = [];
 // tracks real changes, so pages keep their own date instead of all moving on every build.
 const DEFAULT_LASTMOD = "2026-10-21";
 const CONTENT_UPDATED = "2026-10-22";
+const TOOLS_DATE = "2026-11-29"; // free tools, new guides, review strips and tool links added
 const CONDITIONS_DATE = "2026-11-17"; // condition landing pages added // related-guide and nearby-area links added
 
 function registerSitemap(url, priority = "0.8", changefreq = "weekly", lastmod = DEFAULT_LASTMOD) {
@@ -134,7 +136,7 @@ const homeHtml = renderMasterLayout({
   content: renderHomePage()
 });
 writeHtml("index.html", homeHtml);
-registerSitemap("/", "1.0", "daily", CONTENT_UPDATED);
+registerSitemap("/", "1.0", "daily", TOOLS_DATE);
 
 // 2. SERVICES OVERVIEW
 const servicesOverviewHtml = renderMasterLayout({
@@ -189,7 +191,7 @@ SERVICES.forEach(service => {
   });
 
   writeHtml(`services/${service.slug}/index.html`, servicePageHtml);
-  registerSitemap(`/services/${service.slug}/`, "0.9", "weekly", CONTENT_UPDATED);
+  registerSitemap(`/services/${service.slug}/`, "0.9", "weekly", TOOLS_DATE);
 });
 
 // 3b. CONDITION LANDING PAGES (/conditions/)
@@ -421,13 +423,13 @@ const blogOverviewHtml = renderMasterLayout({
   content: renderBlogOverview()
 });
 writeHtml("blog/index.html", blogOverviewHtml);
-registerSitemap("/blog/", "0.8", "weekly", CONTENT_UPDATED);
+registerSitemap("/blog/", "0.8", "weekly", TOOLS_DATE);
 
 // 13. INDIVIDUAL BLOG POSTS
 // Every post page gained related-service and related-article links on CONTENT_UPDATED.
 function postModified(post) {
   const own = post.dateModified || post.date;
-  return own > CONTENT_UPDATED ? own : CONTENT_UPDATED;
+  return own > TOOLS_DATE ? own : TOOLS_DATE;
 }
 
 const reviewer = DOCTORS.find(d => d.id === "dr-piyush-saxena");
@@ -500,6 +502,80 @@ BLOG_POSTS.forEach(post => {
   writeHtml(`blog/${post.slug}/index.html`, postHtml);
   registerSitemap(`/blog/${post.slug}/`, "0.7", "monthly", postModified(post));
 });
+
+// 13b. FREE TOOLS (/tools/) + printable guide
+const toolsHubHtml = renderMasterLayout({
+  title: "Free Health Tools & Home Care Guide | Srinika Lucknow",
+  metaDescription: "Free vitals checker, BMI calculator, bedsore risk checker, home care needs finder and a printable patient care guide from Srinika Medisurge, Lucknow.",
+  canonicalUrl: "/tools/",
+  currentPath: "/tools/",
+  breadcrumbs: [{ name: "Free Tools", url: "/tools/" }],
+  content: renderToolsHub()
+});
+writeHtml("tools/index.html", toolsHubHtml);
+registerSitemap("/tools/", "0.8", "monthly", TOOLS_DATE);
+
+TOOLS.forEach(tool => {
+  const toolSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": `${CONFIG.siteUrl}/tools/${tool.slug}/#tool`,
+        "name": tool.schemaName,
+        "url": `${CONFIG.siteUrl}/tools/${tool.slug}/`,
+        "description": tool.metaDescription,
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any (web browser)",
+        "inLanguage": "en-IN",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "publisher": { "@id": `${CONFIG.siteUrl}/#organization` }
+      },
+      { "@type": "MedicalWebPage", "name": tool.schemaName, "url": `${CONFIG.siteUrl}/tools/${tool.slug}/`, "audience": { "@type": "MedicalAudience", "audienceType": "Patient" }, "reviewedBy": { "@type": "Person", "name": reviewer.name, "jobTitle": reviewer.role, "url": `${CONFIG.siteUrl}/doctors/` } }
+    ]
+  };
+  const toolHtml = renderMasterLayout({
+    title: tool.title,
+    metaDescription: tool.metaDescription,
+    canonicalUrl: `/tools/${tool.slug}/`,
+    currentPath: `/tools/${tool.slug}/`,
+    breadcrumbs: [
+      { name: "Free Tools", url: "/tools/" },
+      { name: tool.name, url: `/tools/${tool.slug}/` }
+    ],
+    schema: toolSchema,
+    content: tool.render()
+  });
+  writeHtml(`tools/${tool.slug}/index.html`, toolHtml);
+  registerSitemap(`/tools/${tool.slug}/`, "0.8", "monthly", TOOLS_DATE);
+});
+
+const guideHtml = renderMasterLayout({
+  title: GUIDE.title,
+  metaDescription: GUIDE.metaDescription,
+  canonicalUrl: `/tools/${GUIDE.slug}/`,
+  currentPath: `/tools/${GUIDE.slug}/`,
+  breadcrumbs: [
+    { name: "Free Tools", url: "/tools/" },
+    { name: "Home Care Guide", url: `/tools/${GUIDE.slug}/` }
+  ],
+  schema: {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Home Patient Care Guide and Checklist",
+    "description": GUIDE.metaDescription,
+    "inLanguage": "en-IN",
+    "datePublished": TOOLS_DATE,
+    "dateModified": TOOLS_DATE,
+    "author": { "@type": "Organization", "name": CONFIG.brandName, "url": CONFIG.siteUrl },
+    "publisher": { "@id": `${CONFIG.siteUrl}/#organization` },
+    "mainEntityOfPage": `${CONFIG.siteUrl}/tools/${GUIDE.slug}/`
+  },
+  content: renderGuide()
+});
+writeHtml(`tools/${GUIDE.slug}/index.html`, guideHtml);
+registerSitemap(`/tools/${GUIDE.slug}/`, "0.8", "monthly", TOOLS_DATE);
 
 // 14. ABOUT PAGE
 const aboutHtml = renderMasterLayout({

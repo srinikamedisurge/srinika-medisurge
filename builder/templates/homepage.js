@@ -526,6 +526,23 @@ function renderHomePage() {
       </div>
     </section>
 
+    <!-- 7a. FREE HEALTH TOOLS -->
+    <section class="py-14 sm:py-16 bg-emerald-50/50 border-t border-slate-200/80" id="free-tools">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-8">
+          <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider bg-emerald-100 px-3.5 py-1.5 rounded-full border border-emerald-200">Free, No Sign-up</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight font-heading mt-3 mb-3">Free Health Tools for Home Care</h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">Check vitals, find the right kind of care and download a printable care guide.</p>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <a href="/tools/vitals-checker/" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-emerald-300 hover:shadow-md transition block"><i class="fa-solid fa-heart-pulse text-rose-500 text-xl mb-3 block"></i><span class="font-bold text-slate-900 text-sm block">Vitals Checker</span><span class="text-xs text-slate-500">SpO2, BP, pulse, sugar</span></a>
+          <a href="/tools/home-care-needs-finder/" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-emerald-300 hover:shadow-md transition block"><i class="fa-solid fa-user-nurse text-emerald-600 text-xl mb-3 block"></i><span class="font-bold text-slate-900 text-sm block">Care Needs Finder</span><span class="text-xs text-slate-500">Nurse, attendant or physio?</span></a>
+          <a href="/tools/bedsore-risk-checker/" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-emerald-300 hover:shadow-md transition block"><i class="fa-solid fa-bed-pulse text-amber-500 text-xl mb-3 block"></i><span class="font-bold text-slate-900 text-sm block">Bedsore Risk Checker</span><span class="text-xs text-slate-500">9 quick questions</span></a>
+          <a href="/tools/home-care-guide/" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-emerald-300 hover:shadow-md transition block"><i class="fa-solid fa-file-pdf text-sky-600 text-xl mb-3 block"></i><span class="font-bold text-slate-900 text-sm block">Home Care Guide</span><span class="text-xs text-slate-500">Printable checklist</span></a>
+        </div>
+      </div>
+    </section>
+
     <!-- 7b. LATEST HOME CARE GUIDES -->
     <section class="py-16 sm:py-20 bg-white border-t border-slate-200/80" id="guides">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

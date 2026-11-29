@@ -3,6 +3,25 @@ const { askPriceText, askPriceLink, askPriceBox } = require('./ask_price.js');
 const SERVICES = require('../data/services.js');
 const AREAS = require('../data/areas.js');
 const { POSTS_BY_DATE } = require('./blog_pages.js');
+const TESTIMONIALS = require('../data/testimonials.js');
+
+// Which real patient stories sit under which service page. Anything unlisted falls back to the emergency story.
+const REVIEW_IDS = {
+  "urinary-catheterization-at-home-lucknow": ["alok-kumar-srivastava", "vikram-tripathi"],
+  "wound-dressing-at-home-lucknow": ["rashmi-mishra", "vikram-tripathi"],
+  "doctor-home-visit-lucknow": ["vikramaditya-singh", "mohit-awasthi"],
+  "online-doctor-consultation": ["kavita-tiwari", "vikramaditya-singh"],
+  "ng-tube-insertion-at-home-lucknow": ["vikram-tripathi", "alok-kumar-srivastava"],
+  "iv-drip-injection-at-home-lucknow": ["rashmi-mishra", "mohit-awasthi"],
+  "physiotherapy-at-home-lucknow": ["kavita-tiwari", "rashmi-mishra"],
+  "bipap-oxygen-support-at-home-lucknow": ["mohit-awasthi", "vikram-tripathi"],
+  "home-nursing-lucknow": ["alok-kumar-srivastava", "rashmi-mishra"],
+  "nebulization-vitals-ecg-at-home": ["mohit-awasthi", "vikramaditya-singh"]
+};
+function reviewsFor(slug) {
+  const ids = REVIEW_IDS[slug] || ["mohit-awasthi", "alok-kumar-srivastava"];
+  return ids.map(id => TESTIMONIALS.find(t => t.id === id)).filter(Boolean);
+}
 
 function renderServicesOverview() {
   return `
@@ -347,6 +366,22 @@ function renderServiceDetailPage(service) {
             </div>
           </div>
         ` : ''}
+
+        <!-- Named patient stories -->
+        <div class="p-6 sm:p-8 bg-amber-50/60 border border-amber-100 rounded-3xl">
+          <div class="flex items-center justify-between gap-3 mb-4">
+            <h3 class="text-xl font-bold text-slate-900 font-heading">What Lucknow families say</h3>
+            <a href="/reviews/" class="text-xs font-bold text-sky-600 hover:underline shrink-0">All patient stories</a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${reviewsFor(service.slug).map(t => `
+              <figure class="bg-white rounded-2xl p-5 border border-slate-200">
+                <div class="flex text-amber-400 text-xs gap-1 mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <blockquote class="text-sm text-slate-700 leading-relaxed">&ldquo;${t.highlight}&rdquo;</blockquote>
+                <figcaption class="mt-3 text-xs text-slate-500"><strong class="text-slate-800">${t.name}</strong>, ${t.location}<br><span class="text-emerald-700 font-semibold">${t.service}</span></figcaption>
+              </figure>`).join('')}
+          </div>
+        </div>
 
         <!-- Final Service Callout CTA -->
         <div class="p-8 bg-gradient-to-r from-medical-navy via-brand-900 to-medical-teal text-white rounded-3xl text-center space-y-4">
