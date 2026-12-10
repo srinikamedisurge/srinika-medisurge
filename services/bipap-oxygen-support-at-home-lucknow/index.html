@@ -59,7 +59,7 @@
   <link rel="stylesheet" href="/assets/css/custom.css">
 
   <!-- Tailwind CSS, precompiled (npm run build:css, config in tailwind.config.js) -->
-  <link rel="stylesheet" href="/assets/css/tailwind.css?v=5ed3dadc">
+  <link rel="stylesheet" href="/assets/css/tailwind.css?v=680d0212">
 
   <!-- Schema: Sitewide MedicalBusiness / LocalBusiness -->
   <script type="application/ld+json">
@@ -174,6 +174,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "BiPAP gives pressure support that helps the lungs move air and clear carbon dioxide. An oxygen concentrator only raises the oxygen content of the air. Some patients need one and some need both, as decided by the doctor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a BiPAP machine be used with an oxygen concentrator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the doctor prescribes oxygen. The concentrator is connected to the BiPAP mask or tubing through an oxygen port, and our technician sets it up at home. Read <a href=\"/blog/when-is-bipap-oxygen-support-needed-at-home/\" class=\"text-sky-600 font-semibold hover:underline\">when BiPAP or oxygen is needed at home</a>."
           }
         },
         {
@@ -699,6 +707,16 @@
                 </button>
                 <div class="faq-content px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
                   BiPAP gives pressure support that helps the lungs move air and clear carbon dioxide. An oxygen concentrator only raises the oxygen content of the air. Some patients need one and some need both, as decided by the doctor.
+                </div>
+              </div>
+            
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs">
+                <button onclick="toggleFaq(this)" type="button" class="w-full text-left p-5 flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base focus:outline-none">
+                  <span>Can a BiPAP machine be used with an oxygen concentrator?</span>
+                  <i class="fa-solid fa-chevron-down faq-icon text-slate-400 text-xs shrink-0 transition-transform"></i>
+                </button>
+                <div class="faq-content px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  Yes, if the doctor prescribes oxygen. The concentrator is connected to the BiPAP mask or tubing through an oxygen port, and our technician sets it up at home. Read <a href="/blog/when-is-bipap-oxygen-support-needed-at-home/" class="text-sky-600 font-semibold hover:underline">when BiPAP or oxygen is needed at home</a>.
                 </div>
               </div>
             

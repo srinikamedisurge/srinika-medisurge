@@ -207,12 +207,13 @@ const NEW_POSTS = [
   },
   {
     slug: "ryles-tube-ng-feeding-at-home-safe-steps",
+    dateModified: "2026-12-10",
     title: "Ryle's Tube (NG Tube) Feeding at Home: Safe Steps and Common Mistakes",
     shortTitle: "Ryle's Tube Feeding at Home",
     date: "2026-11-17",
     author: AUTHOR,
-    metaTitle: "Ryle's Tube (NG Tube) Feeding at Home | Safe Steps & Mistakes to Avoid",
-    metaDescription: "How to feed a patient through a Ryle's (NG) tube at home: positioning, flushing, food consistency, hygiene and warning signs. Nurse support in Lucknow, call +91 96530 01359.",
+    metaTitle: "Ryle's Tube Feeding at Home: Steps, Syringe & Cleaning",
+    metaDescription: "Ryle's (NG) tube feeding at home: sitting position, using the feeding syringe, when to clamp, how to clean the tube and warning signs. Nurse help in Lucknow.",
     readTime: "7 min read",
     category: "Procedures",
     excerpt: "A feeding tube lets a patient who cannot swallow safely receive food and medicines. Done wrongly, it can cause choking or chest infection, so these basics matter.",
@@ -277,6 +278,18 @@ const NEW_POSTS = [
       ${EMERGENCY_NOTE}
     `,
     faqs: [
+      {
+        q: "How do I clean a Ryle's tube?",
+        a: "Flush the tube with clean water using the feeding syringe before and after every feed and medicine, as your nurse showed you. Wash the syringe after each use and let it dry. Clean the nose and the tape area daily. Never push anything into the tube to clear a block; call your nurse."
+      },
+      {
+        q: "Why is a Ryle's tube clamped?",
+        a: "The clamp or cap keeps the tube closed between feeds so stomach contents do not leak back and air does not enter. Close it after each feed and flush, and open it only for the next feed or medicine."
+      },
+      {
+        q: "Which syringe is used for Ryle's tube feeding?",
+        a: "A large feeding syringe with a tip that fits the tube is used. Use the type your hospital or nurse gave you, keep it only for feeding, and replace it when it becomes stiff or hard to clean."
+      },
       {
         q: "How long should a patient sit upright after tube feeding?",
         a: "Usually for about 30 to 60 minutes after the feed, but follow the instructions of your doctor or nurse. Keeping the head and chest raised reduces the risk of food entering the lungs."

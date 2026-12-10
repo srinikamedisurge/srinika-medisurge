@@ -284,12 +284,13 @@ const POSTS = [
   },
   {
     slug: "air-mattress-for-bedsore-prevention-how-it-works",
+    dateModified: "2026-12-10",
     title: "Air Mattress for Bedsores: How It Works, Who Needs One and How to Use It Properly",
     shortTitle: "Air Mattress for Bedsore Prevention",
     date: DATE,
     author: AUTHOR,
-    metaTitle: "Air Mattress for Bedsores | How It Works & Right Use",
-    metaDescription: "Does an anti-bedsore air mattress work? Learn how alternating-pressure mattresses help, who needs one and why turning is still necessary. Lucknow guide.",
+    metaTitle: "Air Mattress for Patients: Uses, Benefits & Bedsore Care",
+    metaDescription: "Uses and benefits of an air bed for bedridden patients: how an alternating-pressure mattress lowers bedsore risk, who needs one and how to use it right.",
     readTime: "5 min read",
     category: "Bedsore Prevention",
     excerpt: "An air mattress can lower pressure on the skin of a bedridden patient, but it does not replace turning, clean dry skin and good nutrition. Here is how to use it right.",
@@ -326,6 +327,8 @@ const POSTS = [
       NOTE_EN
     ].join("\n"),
     faqs: [
+      { q: "What are the benefits of an air bed for patients?", a: "It keeps shifting pressure under the body, which lowers the risk of bedsores, makes long bed rest more comfortable and helps early pressure marks settle. It works best with regular turning, clean dry skin and good nutrition." },
+      { q: "Can I get an air mattress on rent in Lucknow?", a: "Yes. Srinika Medisurge gives anti-bedsore air mattresses with pump on rent in Lucknow, with delivery and setup. See <a href=\"/equipment/\" class=\"text-sky-600 font-semibold hover:underline\">medical equipment on rent</a> or call +91 96530 01359." },
       { q: "Can an air mattress cure an existing bedsore?", a: "No. It helps reduce pressure so healing is possible, but wound care, turning, nutrition and a doctor's guidance are still needed." },
       { q: "Do I still need to turn the patient on an air mattress?", a: "Yes. The mattress lowers pressure but does not remove it, so regular repositioning is still important." },
       { q: "What if there is a power cut?", a: "Some mattresses stay inflated for a while. Turn the patient and keep the skin checked. Ask us about backup options for long outages." }

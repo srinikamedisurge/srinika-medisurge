@@ -247,10 +247,10 @@ const BLOG_POSTS = [
     title: "GDA vs Nurse vs Patient Attendant vs EMT: Who Do You Need for Care at Home?",
     shortTitle: "GDA vs Nurse vs Attendant",
     date: "2026-10-22",
-    dateModified: "2026-11-23",
+    dateModified: "2026-12-10",
     author: "Srinika Medisurge Medical Team (Guided by Dr. Piyush Saxena)",
-    metaTitle: "GDA vs Nurse vs Attendant: Who Do You Need? | Lucknow",
-    metaDescription: "GDA, nurse, patient attendant or EMT: who should you hire for home care? Simple comparison of what each can and cannot do, with a quick way to choose. Lucknow.",
+    metaTitle: "What Is GDA Staff? GDA vs Nurse vs Attendant | Lucknow",
+    metaDescription: "GDA staff means General Duty Assistant. See what a GDA, nurse, patient attendant and EMT can and cannot do at home, and how to choose the right one.",
     readTime: "6 min read",
     category: "Home Nursing",
     excerpt: "A GDA, a nurse, an attendant and an EMT do very different jobs. Here's how to choose the right person for your patient at home.",
@@ -320,6 +320,10 @@ const BLOG_POSTS = [
       </p>
     `,
     faqs: [
+      {
+        q: "What does GDA staff mean?",
+        a: "GDA stands for General Duty Assistant. A GDA is trained to help with a patient's daily care: bathing, feeding, turning, toileting, walking support and basic vitals checks. GDAs work in hospitals and homes. They do not do clinical procedures like injections or IV drips."
+      },
       {
         q: "Can a GDA give injections or put an IV drip?",
         a: "No. A GDA handles personal care, turning, feeding and basic vitals checks. Injections, IV drips, catheterization and wound dressing are done by a certified GNM or B.Sc nurse."
@@ -667,10 +671,10 @@ const BLOG_POSTS = [
     title: "When Is BiPAP or Oxygen Support Needed at Home? Indications & Safety",
     shortTitle: "BiPAP & Oxygen Support at Home",
     date: "2026-10-12",
-    dateModified: "2026-11-23",
+    dateModified: "2026-12-10",
     author: "Srinika Medisurge Medical Team (Guided by Dr. Piyush Saxena)",
     metaTitle: "Does BiPAP Need an Oxygen Cylinder? BiPAP vs Oxygen Guide",
-    metaDescription: "Does a BiPAP machine need an oxygen cylinder? BiPAP vs oxygen concentrator explained in simple words, plus who needs each at home and safety tips. Lucknow.",
+    metaDescription: "No, a BiPAP machine does not need an oxygen cylinder. It runs on room air; oxygen is added only if the doctor advises. BiPAP vs oxygen concentrator explained.",
     readTime: "8 min read",
     category: "Respiratory Support",
     excerpt: "Learn how non-invasive BiPAP ventilation and continuous oxygen concentrators help COPD, sleep apnea, and post-ICU patients breathe comfortably at home.",
@@ -753,6 +757,14 @@ const BLOG_POSTS = [
       {
         q: "Does a BiPAP machine need an oxygen cylinder?",
         a: "No. A BiPAP machine uses room air and runs on electricity. Oxygen is added only if the doctor prescribes it for a low oxygen level, through the oxygen inlet from a concentrator or cylinder at the flow the doctor sets. A cylinder is useful as a backup during a power cut."
+      },
+      {
+        q: "Does BiPAP provide oxygen?",
+        a: "Not by itself. BiPAP pushes room air under pressure to help breathing and to remove carbon dioxide. If the oxygen level stays low, the doctor may add oxygen from a concentrator or cylinder into the BiPAP circuit."
+      },
+      {
+        q: "Can a BiPAP machine be used without oxygen?",
+        a: "Yes. Many patients use BiPAP on room air only, for example in sleep apnea or COPD with carbon dioxide build-up. Whether extra oxygen is also needed is decided by the doctor from the SpO2 and blood gas reports."
       },
       {
         q: "What is the difference between BiPAP and an oxygen concentrator?",

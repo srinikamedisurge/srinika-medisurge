@@ -191,7 +191,7 @@ SERVICES.forEach(service => {
   });
 
   writeHtml(`services/${service.slug}/index.html`, servicePageHtml);
-  registerSitemap(`/services/${service.slug}/`, "0.9", "weekly", TOOLS_DATE);
+  registerSitemap(`/services/${service.slug}/`, "0.9", "weekly", service.dateModified || TOOLS_DATE);
 });
 
 // 3b. CONDITION LANDING PAGES (/conditions/)

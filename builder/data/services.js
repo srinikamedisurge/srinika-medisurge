@@ -1,6 +1,7 @@
 const SERVICES = [
   {
     slug: "doctor-home-visit-lucknow",
+    dateModified: "2026-12-10",
     title: "Doctor Home Visit in Lucknow – Doorstep Medical Consultation",
     shortTitle: "Doctor Home Visit",
     category: "consultation",
@@ -12,8 +13,8 @@ const SERVICES = [
     priceNote: "₹2000 flat within 5 km radius in Lucknow. Minimal distance charge beyond 5 km.",
     duration: "45 - 60 mins",
     responseTime: "30 - 45 Mins across Lucknow (15 - 25 Mins in Gomti Nagar)",
-    metaTitle: "Doctor Home Visit in Lucknow | 24/7, Arrives in 30-45 Min",
-    metaDescription: "Need a doctor at home in Lucknow? Doctors visit in 30-45 min, day or night, for checkup, prescription and follow-up. Call +91 96530 01359.",
+    metaTitle: "Doctor Home Visit in Lucknow | Doctor at Home in 30-45 Min",
+    metaDescription: "Doctor home visit in Lucknow, 24/7: a registered doctor reaches your home in 30-45 min for checkup, prescription and follow-up. Book on +91 96530 01359.",
     summary: "Comprehensive in-person doctor visit at your residence for physical assessment, examination, diagnosis, vitals check, and customized treatment planning.",
     whoNeedsIt: [
       "Elderly parents or senior citizens who find hospital OPD queues, long waiting times, and staircases physically exhausting.",
@@ -61,7 +62,19 @@ const SERVICES = [
       },
       {
         q: "How much does a doctor home visit cost in Lucknow?",
-        a: "The doctor visit fee depends on your location and the patient's needs. Message us on WhatsApp or call +91 96530 01359 and we will share the exact charges for your case. There are no hidden charges."
+        a: "The fee depends on the distance from our team, the time of the visit and whether a procedure like an injection or dressing is needed. Message us on WhatsApp or call +91 96530 01359 and we will tell you the exact charge before the doctor leaves. There are no hidden charges."
+      },
+      {
+        q: "How fast can a doctor come home in Lucknow?",
+        a: "Usually within 30-45 minutes across Lucknow and 15-25 minutes in Gomti Nagar, depending on traffic and the time of day. Call +91 96530 01359 and we will confirm the arrival time."
+      },
+      {
+        q: "Is a doctor home visit available at night?",
+        a: "Yes. Doctor home visits are available 24/7, including nights, Sundays and holidays. For chest pain, unconsciousness or severe breathlessness, call 108 first."
+      },
+      {
+        q: "What should I keep ready for the doctor's visit?",
+        a: "Keep the patient's old prescriptions, discharge summary, recent test reports and the medicines they are taking. A list of symptoms with when they started helps the doctor a lot."
       },
       {
         q: "Can the doctor write a valid prescription during the home visit?",
@@ -156,6 +169,7 @@ const SERVICES = [
   },
   {
     slug: "home-nursing-lucknow",
+    dateModified: "2026-12-10",
     title: "Home Nursing Care in Lucknow – Certified GNM & B.Sc Nurses",
     shortTitle: "Home Nursing Care",
     category: "nursing",
@@ -167,7 +181,7 @@ const SERVICES = [
     priceNote: "Total 3 shifts in 24 hours: Morning shift (7h): ₹999, Evening shift (7h): ₹999, Night shift (10h): ₹1,299.",
     duration: "Morning 7h / Evening 7h / Night 10h (24h Total)",
     responseTime: "30 - 45 Mins in Lucknow (15 - 25 Mins in Gomti Nagar)",
-    metaTitle: "Home Nurse in Lucknow | Male & Female Nurses, 12/24 Hr",
+    metaTitle: "Nurse for Home Care in Lucknow | Female & Male, 12/24 Hr",
     metaDescription: "Hire a trained home nurse in Lucknow: male or female GNM/B.Sc nurses, 12 or 24-hour care, injections, drips, dressing. Call +91 96530 01359.",
     summary: "Dedicated, compassionate clinical nursing care for elderly, bedridden, paralyzed, and post-surgery recovering patients in the comfort of home.",
     whoNeedsIt: [
@@ -213,6 +227,14 @@ const SERVICES = [
       {
         q: "Are your visiting nurses certified and background-verified?",
         a: "Yes, 100%. All nursing officers at Srinika Medisurge are certified GNM or B.Sc Nursing graduates with institutional hospital experience and clean verified backgrounds."
+      },
+      {
+        q: "How do I book a female nurse for home care in Lucknow?",
+        a: "Call or WhatsApp +91 96530 01359 and tell us the patient's condition, the shift (morning, evening or night) and that you need a female nurse. Female GNM and B.Sc nurses are available for elderly women, post-delivery mothers and female patients after surgery."
+      },
+      {
+        q: "Is a male nurse available for elderly male patients?",
+        a: "Yes. Male nurses are available for elderly or heavy male patients who need lifting, turning, catheter care or bathing support, for day, night or 24-hour shifts."
       },
       {
         q: "Can I get both male and female nurses in Lucknow?",
@@ -536,6 +558,7 @@ const SERVICES = [
   },
   {
     slug: "physiotherapy-at-home-lucknow",
+    dateModified: "2026-12-10",
     title: "Physiotherapy at Doorstep in Lucknow – Neuro & Orthopedic Care",
     shortTitle: "Physiotherapy at Doorstep",
     category: "physiotherapy",
@@ -547,8 +570,8 @@ const SERVICES = [
     priceNote: "₹600 flat per targeted 45-60 minute session at your doorstep. Discounted 10-session and monthly rehab plans available.",
     duration: "45 - 60 mins",
     responseTime: "Scheduled at your convenience (Same-day appointments available)",
-    metaTitle: "Physiotherapy at Home in Lucknow | Stroke, Knee & Back Rehab",
-    metaDescription: "Home physiotherapy in Lucknow by Dr. Desh Deepak Singh (MPT Neuro): stroke, paralysis, knee replacement and back pain rehab. Call +91 96530 01359.",
+    metaTitle: "Physiotherapy at Home in Lucknow | Same-Day Physio Visit",
+    metaDescription: "Physiotherapist at home in Lucknow for stroke, paralysis, knee replacement and back pain. Same-day visits and 10-session plans. Call +91 96530 01359.",
     summary: "Targeted bedside physical therapy by certified physiotherapists (B.P.T., M.P.T. Neuro) for neurological rehabilitation, post-stroke recovery, paralysis mobilization, and orthopedic pain relief.",
     whoNeedsIt: [
       "Stroke survivors experiencing hemiplegia, paralysis, balance loss, or motor coordination deficits.",
@@ -595,6 +618,18 @@ const SERVICES = [
         a: "Session charges depend on the patient's condition and the rehab plan. We also offer economical 10-session and monthly recovery packages. Message us on WhatsApp or call +91 96530 01359 and we will share the exact charges for your case."
       },
       {
+        q: "What decides the charges for physiotherapy at home?",
+        a: "Charges depend on the condition (stroke, knee replacement, back pain), the length of each session, how many sessions are planned and your area of Lucknow. A 10-session or monthly plan costs less per visit than single sessions. WhatsApp or call +91 96530 01359 for the exact rate for your case."
+      },
+      {
+        q: "How many physiotherapy sessions will the patient need?",
+        a: "It depends on the condition. Back or neck pain may improve in a few sessions, while stroke or knee-replacement rehab often needs regular sessions over several weeks. The physiotherapist will suggest a plan after the first visit and review it as the patient improves."
+      },
+      {
+        q: "Which areas of Lucknow do you cover for home physiotherapy?",
+        a: "We cover most of Lucknow, including Gomti Nagar, Gomti Nagar Extension, Indira Nagar, Aliganj, Jankipuram, Hazratganj, Mahanagar, Alambagh, Ashiyana and Shaheed Path. Call to confirm your locality."
+      },
+      {
         q: "Does the physiotherapist bring therapeutic machines to the house?",
         a: "Yes. Our therapists bring advanced portable physiotherapy systems including multi-channel TENS, IFT machines, Ultrasound Therapy (UST), and muscle stimulators as needed for the patient's condition."
       },
@@ -612,6 +647,7 @@ const SERVICES = [
   },
   {
     slug: "bipap-oxygen-support-at-home-lucknow",
+    dateModified: "2026-12-10",
     title: "BiPAP Machine & Oxygen Support at Home in Lucknow",
     shortTitle: "BiPAP & Oxygen Support",
     category: "icu",
@@ -673,6 +709,10 @@ const SERVICES = [
       {
         q: "What is the difference between BiPAP and an oxygen concentrator?",
         a: "BiPAP gives pressure support that helps the lungs move air and clear carbon dioxide. An oxygen concentrator only raises the oxygen content of the air. Some patients need one and some need both, as decided by the doctor."
+      },
+      {
+        q: "Can a BiPAP machine be used with an oxygen concentrator?",
+        a: "Yes, if the doctor prescribes oxygen. The concentrator is connected to the BiPAP mask or tubing through an oxygen port, and our technician sets it up at home. Read <a href=\"/blog/when-is-bipap-oxygen-support-needed-at-home/\" class=\"text-sky-600 font-semibold hover:underline\">when BiPAP or oxygen is needed at home</a>."
       },
       {
         q: "What is the difference between CPAP and BiPAP?",
