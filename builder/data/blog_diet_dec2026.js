@@ -159,7 +159,7 @@ const POSTS = [
         "<strong>Add one bowl of curd</strong> a day for calcium and gut health, and one or two fruits in place of juice."
       ]),
       h2("How much protein and water?"),
-      p("For most healthy adults a useful target is about 0.8 to 1.0 grams of protein for each kilogram of body weight a day, from food. A 60 kg adult would aim for roughly 50 to 60 grams. Water needs depend on weather and work, but about 30 to 35 ml per kg of body weight a day is a common guide, so around 2 to 2.5 litres for many adults. Urine that is pale yellow is a simple sign you are drinking enough."),
+      p("ICMR-NIN 2020 sets the protein requirement for healthy Indian adults at 0.83 grams for each kilogram of body weight a day (the RDA), mostly from food. A 60 kg adult needs about 50 grams a day, and up to about 60 grams is fine for most healthy adults. Water needs depend on weather and work, but about 30 to 35 ml per kg of body weight a day is a common guide, so around 2 to 2.5 litres for many adults. Urine that is pale yellow is a simple sign you are drinking enough."),
       h2("A sample day of Indian food"),
       ul([
         "<strong>Morning:</strong> warm water. Tea or coffee with less sugar, or none.",
@@ -170,7 +170,7 @@ const POSTS = [
         "<strong>Dinner (2 to 3 hours before sleep):</strong> one or two rotis with paneer, egg, chicken, fish or dal, plus a light sabzi."
       ]),
       h2("Oil, sugar and salt"),
-      p("Keep cooking oil to about 4 teaspoons (20 g) a day for an adult, measured in a spoon rather than poured. Use fewer fried snacks, sweets and packaged foods, which are often high in oil, sugar and salt. Read the label on pickles, namkeen and sauces. Adults generally need less than one teaspoon of salt a day, and it is easy to go above that through pickles and papad."),
+      p("ICMR-NIN advises a limit on visible fat (cooking oil and ghee). The limit depends on calorie needs: about 27 g (around 5 teaspoons) for a 2000 kcal diet, and between 20 and 50 g for most people. Measure it in a spoon rather than pouring from the bottle. Use fewer fried snacks, sweets and packaged foods, which are often high in oil, sugar and salt. Read the label on pickles, namkeen and sauces. Adults generally need less than one teaspoon of salt a day, and it is easy to go above that through pickles and papad."),
       h2("Check your numbers, then decide"),
       p("Use the " + link("/tools/diet-plan-by-age/", "Diet Plan Finder by Age") + " to see an estimate of daily calories and protein for your age, height, weight and activity. Use the " + link("/tools/bmi-calculator/", "BMI calculator with Indian cut-offs") + " to see where your weight sits. These are general guides. For weight loss or gain, or if you have diabetes, BP, thyroid, heart or kidney problems, talk to a doctor or dietitian before changing your diet in a big way."),
       h2("When to see a doctor"),
