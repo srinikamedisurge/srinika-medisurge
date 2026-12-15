@@ -441,7 +441,7 @@ const TOOLS = [
     desc: 'Feeding stages for a baby, a daily healthy plate for adults, and a soft, protein-rich plan for elders.',
     title: 'Diet Plan by Age: Baby, Adult & Elderly Calculator | Srinika',
     metaDescription: 'Free diet plan finder for Indian families: feeding stages for babies (0-12 months), calories and healthy plate for adults, soft protein-rich plan for elderly. Srinika Lucknow.',
-    render: renderDietAge, schemaName: 'Diet Plan Finder by Age'
+    render: renderDietAge, schemaName: 'Diet Plan Finder by Age', dateModified: '2026-12-15'
   }
 ];
 

@@ -548,7 +548,7 @@ TOOLS.forEach(tool => {
     content: tool.render()
   });
   writeHtml(`tools/${tool.slug}/index.html`, toolHtml);
-  registerSitemap(`/tools/${tool.slug}/`, "0.8", "monthly", TOOLS_DATE);
+  registerSitemap(`/tools/${tool.slug}/`, "0.8", "monthly", tool.dateModified || TOOLS_DATE);
 });
 
 const guideHtml = renderMasterLayout({
