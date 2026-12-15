@@ -110,7 +110,8 @@ const TOOL_INFO = {
   "vitals-checker": { name: "Vitals Reference Checker", nameHi: "वाइटल्स रेफरेंस चेकर", d: "Compare SpO2, pulse, BP, temperature and sugar readings with common adult ranges.", dHi: "SpO2, नब्ज़, BP, तापमान और शुगर की रीडिंग को सामान्य सीमा से मिलाएँ।", icon: "fa-heart-pulse" },
   "bedsore-risk-checker": { name: "Bedsore Risk Checker", nameHi: "बेडसोर रिस्क चेकर", d: "Nine quick questions to see how closely the skin needs watching.", dHi: "नौ सवालों में जानें कि त्वचा पर कितना ध्यान देना है।", icon: "fa-bed-pulse" },
   "home-care-needs-finder": { name: "Home Care Needs Finder", nameHi: "होम केयर नीड्स फ़ाइंडर", d: "Nurse, attendant, physio or doctor? See what fits your patient.", dHi: "नर्स, अटेंडेंट, फ़िज़ियो या डॉक्टर? देखें मरीज़ को क्या चाहिए।", icon: "fa-user-nurse" },
-  "bmi-calculator": { name: "BMI Calculator (Indian cut-offs)", nameHi: "BMI कैलकुलेटर", d: "Find BMI and healthy weight range using Indian cut-offs.", dHi: "भारतीय मानकों से BMI और स्वस्थ वज़न जानें।", icon: "fa-weight-scale" }
+  "bmi-calculator": { name: "BMI Calculator (Indian cut-offs)", nameHi: "BMI कैलकुलेटर", d: "Find BMI and healthy weight range using Indian cut-offs.", dHi: "भारतीय मानकों से BMI और स्वस्थ वज़न जानें।", icon: "fa-weight-scale" },
+  "diet-plan-by-age": { name: "Diet Plan Finder by Age", nameHi: "उम्र के अनुसार डाइट प्लान", d: "Feeding stages for a baby, a daily healthy plate for adults, and a soft, protein-rich plan for elders.", dHi: "बच्चे के फ़ीडिंग स्टेज, वयस्कों की रोज़ की थाली और बुज़ुर्गों के लिए नरम, प्रोटीन वाला प्लान।", icon: "fa-utensils" }
 };
 // Older posts get their free tool here, so their data files stay untouched.
 const TOOLS_FOR_OLDER_POSTS = {

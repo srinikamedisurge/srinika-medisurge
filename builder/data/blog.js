@@ -1075,4 +1075,4 @@ const BLOG_POSTS = [
   }
 ];
 
-module.exports = BLOG_POSTS.concat(require('./blog_nov2026.js'), require('./blog_hindi.js'), require('./blog_seo_nov23.js'), require('./blog_dec2026.js'), require('./blog_dec2026_services.js'));
+module.exports = BLOG_POSTS.concat(require('./blog_nov2026.js'), require('./blog_hindi.js'), require('./blog_seo_nov23.js'), require('./blog_dec2026.js'), require('./blog_dec2026_services.js'), require('./blog_diet_dec2026.js'));

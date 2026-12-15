@@ -434,6 +434,14 @@ const TOOLS = [
     title: 'Bedsore Risk Checker for Bedridden Patients | Srinika',
     metaDescription: 'Free bedsore (pressure sore) risk checker for bedridden or elderly patients. Answer 9 questions and get care tips. Nurse home visits in Lucknow.',
     render: renderBedsore, schemaName: 'Bedsore Risk Checker'
+  },
+  {
+    slug: 'diet-plan-by-age', icon: 'fa-utensils', color: 'violet',
+    name: 'Diet Plan Finder by Age',
+    desc: 'Feeding stages for a baby, a daily healthy plate for adults, and a soft, protein-rich plan for elders.',
+    title: 'Diet Plan by Age: Baby, Adult & Elderly Calculator | Srinika',
+    metaDescription: 'Free diet plan finder for Indian families: feeding stages for babies (0-12 months), calories and healthy plate for adults, soft protein-rich plan for elderly. Srinika Lucknow.',
+    render: renderDietAge, schemaName: 'Diet Plan Finder by Age'
   }
 ];
 
@@ -446,7 +454,7 @@ const GUIDE = {
 function renderToolsHub() {
   const colors = {
     rose: 'bg-rose-50 text-rose-600', sky: 'bg-sky-50 text-sky-600',
-    emerald: 'bg-emerald-50 text-emerald-600', amber: 'bg-amber-50 text-amber-600'
+    emerald: 'bg-emerald-50 text-emerald-600', amber: 'bg-amber-50 text-amber-600', violet: 'bg-violet-50 text-violet-600'
   };
   return `
     <div class="bg-gradient-to-b from-brand-50 to-white py-12 sm:py-16 border-b border-slate-200">
@@ -476,6 +484,171 @@ function renderToolsHub() {
         <p class="text-xs text-slate-500 text-center">These tools give general guidance only and do not replace a doctor. In an emergency call 108.</p>
       </div>
     </div>`;
+}
+
+/* ------------------------------------------- 6. Diet plan finder by age */
+function renderDietAge() {
+  const opt = (v, t) => `<option value="${v}">${t}</option>`;
+  return toolShell({
+    badge: 'Free Tool',
+    h1: 'Diet Plan Finder by Age: Baby, Adult and Elderly',
+    intro: 'Choose the age group. See a feeding plan for a baby, a daily healthy plate for an adult, or a soft, protein-rich plan for an elderly person.',
+    slug: 'diet-plan-by-age',
+    waText: 'Namaste Dr. Piyush, I used the diet plan finder on your website and would like guidance for my family member.',
+    related: [
+      { name: 'Online doctor consultation', url: '/services/online-doctor-consultation/' },
+      { name: 'Elderly care at home', url: '/conditions/elderly-care-at-home-lucknow/' },
+      { name: 'BMI Calculator (Indian cut-offs)', url: '/tools/bmi-calculator/' }
+    ],
+    faqs: [
+      { q: 'Is this a feeding chart for my baby?', a: 'It is general guidance by age in months. The paediatrician decides the exact feeding plan, especially for premature babies, babies with weight or health problems, and babies on formula.' },
+      { q: 'How accurate is the calorie figure?', a: 'It is an estimate for keeping your current weight, using a standard formula with your age, height, weight, sex and activity. It is not meant for children, pregnant women or people with a medical diet. For weight loss or gain, talk to a doctor or dietitian.' },
+      { q: 'My parent has diabetes or BP. Should I use the plan above?', a: 'Use the general plate ideas only as a base. Follow the diet chart given by the doctor for diabetes, BP, heart or kidney problems. Our team can help the family arrange a doctor call or home visit.' }
+    ],
+    body: `
+      <div class="grid grid-cols-1 gap-4">
+        <div>
+          <label class="${LABEL}" for="dp-group">Who is this plan for?</label>
+          <select id="dp-group" class="${FIELD}">
+            ${opt('baby', 'Baby (0 to 12 months)')}
+            ${opt('adult', 'Adult (18 to 59 years)')}
+            ${opt('elder', 'Elderly (60 years and above)')}
+          </select>
+        </div>
+      </div>
+
+      <div id="dp-baby-fields" class="mt-5">
+        <label class="${LABEL}" for="dp-bm">Baby's age (in completed months)</label>
+        <input id="dp-bm" type="number" inputmode="numeric" min="0" max="12" step="1" placeholder="e.g. 7" class="${FIELD}">
+      </div>
+
+      <div id="dp-adult-fields" class="hidden mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div><label class="${LABEL}" for="dp-age">Age (years)</label><input id="dp-age" type="number" inputmode="numeric" min="18" max="110" placeholder="e.g. 45" class="${FIELD}"></div>
+        <div><label class="${LABEL}" for="dp-sex">Sex</label><select id="dp-sex" class="${FIELD}">${opt('female', 'Female')}${opt('male', 'Male')}</select></div>
+        <div><label class="${LABEL}" for="dp-h">Height (cm)</label><input id="dp-h" type="number" inputmode="decimal" min="100" max="230" placeholder="e.g. 160" class="${FIELD}"></div>
+        <div><label class="${LABEL}" for="dp-w">Weight (kg)</label><input id="dp-w" type="number" inputmode="decimal" min="20" max="300" placeholder="e.g. 62" class="${FIELD}"></div>
+        <div><label class="${LABEL}" for="dp-act">Daily activity</label><select id="dp-act" class="${FIELD}">${opt('1.2', 'Mostly sitting (office or home chores)')}${opt('1.375', 'Light activity (walks, light work)')}${opt('1.55', 'Moderate activity (exercise or physical work most days)')}</select></div>
+        <div><label class="${LABEL}" for="dp-cond">Any long-term illness?</label><select id="dp-cond" class="${FIELD}">${opt('none', 'No known condition')}${opt('yes', 'Diabetes, BP, heart or kidney problem')}</select></div>
+      </div>
+
+      <div class="mt-6"><button type="button" id="dp-go" class="${BTN} w-full">Show the plan</button></div>
+      <div id="dp-out" class="hidden" role="status" aria-live="polite"></div>
+
+      <script>
+      (function(){
+        var g=document.getElementById('dp-group'), bf=document.getElementById('dp-baby-fields'), af=document.getElementById('dp-adult-fields'), out=document.getElementById('dp-out');
+        function v(id){return document.getElementById(id).value;}
+        function list(items){return '<ul class="list-disc pl-5 space-y-1.5 text-sm mt-2">'+items.map(function(i){return '<li>'+i+'</li>';}).join('')+'</ul>';}
+        function box(tone,html){out.className='mt-6 rounded-2xl border p-5 '+tone; out.innerHTML=html;}
+        function err(msg){box('bg-slate-50 border-slate-200 text-slate-700','<p class="text-sm">'+msg+'</p>');}
+        function note(text){return '<p class="text-xs text-slate-500 mt-4">'+text+'</p>';}
+
+        function babyPlan(){
+          var m=parseFloat(v('dp-bm'));
+          if(!(m>=0&&m<=12&&Math.floor(m)===m)){ return err("Please enter the baby's age in whole months, from 0 to 12. For toddlers and older children, please speak to a paediatrician."); }
+          var stage, tips;
+          if(m<6){
+            stage="Stage 1 (0 to 5 months): breast milk only";
+            tips=["Breastfeed on demand, whenever the baby shows hunger signs. Frequent feeds are normal at this age.",
+                  "Do not give water, honey, tea, herbal drinks or any other food unless the paediatrician advises it.",
+                  "If the baby is on formula, follow the paediatrician's advice on the type and amount. Do not change or dilute it on your own.",
+                  "Ask the paediatrician about vitamin D drops and the vaccine schedule."];
+          } else if(m<9){
+            stage="Stage 2 (6 to 8 months): soft mashed food starts, breast milk continues";
+            tips=["Begin with one food at a time, mashed smooth: ragi or rice porridge, mashed dal with khichdi, banana, potato, pumpkin or carrot.",
+                  "Give 2 small meals a day after breast milk. Start with a teaspoon or two and increase slowly.",
+                  "Wait 3 to 4 days between new foods so that any rash, vomiting or loose stools can be noticed.",
+                  "Iron-rich foods such as ragi, dal, green leafy vegetables and egg yolk are important at this age."];
+          } else if(m<12){
+            stage="Stage 3 (9 to 11 months): mashed family food, 3 meals and 1 or 2 snacks";
+            tips=["Soft khichdi, dalia, idli, or soft roti mashed with dal, curd, paneer or soft cooked vegetables.",
+                  "Soft finger foods the baby can hold: banana pieces, steamed carrot sticks, soft cooked vegetables.",
+                  "Keep breastfeeding alongside solids.",
+                  "Use very little oil or ghee. Do not add salt or sugar."];
+          } else {
+            stage="Stage 4 (12 months): family food in soft, small pieces";
+            tips=["Most family foods can be given, cut small, soft and mildly spiced.",
+                  "Whole milk can be given as a drink from 12 months. Breastfeeding can continue.",
+                  "Honey can be given only from 12 months onwards.",
+                  "Keep salt and sugar low. Offer water with meals."];
+          }
+          var rules=["No honey before 1 year (risk of infant botulism).",
+                     "No cow's milk as the main drink before 1 year.",
+                     "No added salt or sugar, and no sweets, biscuits or packaged juice.",
+                     "Avoid choking hazards: whole nuts, popcorn, whole grapes, hard raw vegetables and large pieces of food.",
+                     "Never put the baby to sleep with a bottle. Clean feeding utensils every time.",
+                     "Call the doctor for poor feeding, repeated vomiting or loose stools, fever, fewer wet nappies, or weight that is not increasing."];
+          box('bg-sky-50 border-sky-300 text-sky-900',
+            '<p class="text-xs font-bold uppercase tracking-wide opacity-70">Baby feeding plan</p>'+
+            '<p class="font-bold mt-1">'+stage+'</p>'+
+            '<p class="text-sm font-bold mt-4">What to do now</p>'+list(tips)+
+            '<p class="text-sm font-bold mt-4">Safety rules for every age</p>'+list(rules)+
+            note("General guidance only. The paediatrician sets the exact plan, especially for premature babies or babies with health problems."));
+        }
+
+        function adultPlan(elder){
+          var age=parseFloat(v('dp-age')), sex=v('dp-sex'), h=parseFloat(v('dp-h')), w=parseFloat(v('dp-w')), act=parseFloat(v('dp-act')), cond=v('dp-cond');
+          if(elder){ if(!(age>=60&&age<=110)) return err("Please enter an age from 60 to 110 years for the elderly plan. For ages 18 to 59, choose the Adult option."); }
+          else { if(!(age>=18&&age<=59)) return err("Please enter an age from 18 to 59 years for the adult plan. For people aged 60 and above, choose the Elderly option."); }
+          if(!(h>=100&&h<=230&&w>=20&&w<=300)) return err("Please enter a height between 100 and 230 cm and a weight between 20 and 300 kg.");
+          var bmr=10*w+6.25*h-5*age+(sex==='male'?5:-161);
+          var kcal=bmr*act;
+          var kLo=Math.round((kcal-100)/10)*10, kHi=Math.round((kcal+100)/10)*10;
+          var pLo=Math.round((elder?1.0:0.8)*w), pHi=Math.round((elder?1.2:1.0)*w);
+          var fl=elder?'1.5':(30*w/1000).toFixed(1), fh=elder?'2.0':(35*w/1000).toFixed(1);
+          var plate, title, tone;
+          if(elder){
+            title='Elderly plan (60 years and above)'; tone='bg-emerald-50 border-emerald-300 text-emerald-900';
+            plate=["Soft, easy-to-chew meals: khichdi, dalia, soft roti dipped in dal, idli or upma.",
+                   "One protein at each meal: dal, paneer, tofu, egg, or fish or chicken cooked soft.",
+                   "Soft cooked vegetables such as lauki, tori, pumpkin, spinach, carrot and beans.",
+                   "One bowl of curd or a glass of milk a day, unless the doctor has advised otherwise.",
+                   "Soft fruit such as banana, papaya, chikoo or stewed apple.",
+                   "Five or six small meals a day rather than two large ones. Keep salt low if BP is high."];
+          } else {
+            title='Adult plan (18 to 59 years)'; tone='bg-emerald-50 border-emerald-300 text-emerald-900';
+            plate=["Half the plate: seasonal vegetables and a salad.",
+                   "One quarter: protein such as dal, rajma, chana, paneer, soya, eggs, chicken or fish.",
+                   "One quarter: whole grains such as roti, brown rice, millets or oats.",
+                   "One bowl of curd and one or two fruits a day.",
+                   "Keep cooking oil to about 4 teaspoons (20 g) a day, and use less sugar, sweets and fried snacks."];
+          }
+          var cards=
+            '<p class="text-xs font-bold uppercase tracking-wide opacity-70">'+title+'</p>'+
+            '<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">'+
+              '<div class="bg-white/70 rounded-xl p-3"><p class="text-xs font-bold opacity-70">Calories to keep weight</p><p class="font-extrabold text-lg">'+kLo+' to '+kHi+' kcal</p></div>'+
+              '<div class="bg-white/70 rounded-xl p-3"><p class="text-xs font-bold opacity-70">Protein per day</p><p class="font-extrabold text-lg">'+pLo+' to '+pHi+' g</p></div>'+
+              '<div class="bg-white/70 rounded-xl p-3"><p class="text-xs font-bold opacity-70">Water per day</p><p class="font-extrabold text-lg">'+fl+' to '+fh+' L</p></div>'+
+            '</div>'+
+            '<p class="text-sm font-bold mt-5">How to build the plate</p>'+list(plate);
+          if(elder){
+            cards+='<p class="text-sm font-bold mt-5">Safety tips for older adults</p>'+list([
+              "Sit upright while eating and for 30 minutes after meals.",
+              "If the person coughs or chokes while eating, or food feels stuck, tell the doctor. This can be a swallowing problem.",
+              "Do not skip meals when unwell. If appetite falls for more than a few days or weight drops without reason, call the doctor.",
+              "Keep the fluid amount as the doctor advises. Heart or kidney patients may need a lower limit."]);
+          }
+          if(cond==='yes'){
+            cards+='<div class="mt-5 p-4 rounded-xl bg-white/80 text-sm"><strong>Long-term illness:</strong> follow the diet chart given by the doctor for diabetes, BP, heart or kidney problems. The numbers above are general. For kidney disease, do not raise protein or fluid unless the nephrologist advises it.</div>';
+          }
+          cards+=note("The calorie figure is an estimate for keeping the current weight. For weight loss or gain, or weight change without a reason, talk to a doctor or dietitian. Not for children or pregnant women.");
+          box(tone, cards);
+        }
+
+        function setFields(){
+          var isBaby=g.value==='baby';
+          bf.className=isBaby?'mt-5':'hidden';
+          af.className=isBaby?'hidden':'mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4';
+          out.className='hidden'; out.innerHTML='';
+        }
+        function run(){ if(g.value==='baby'){ babyPlan(); } else { adultPlan(g.value==='elder'); } }
+        g.addEventListener('change', setFields);
+        document.getElementById('dp-go').addEventListener('click', run);
+        ['dp-bm','dp-age','dp-h','dp-w'].forEach(function(id){ document.getElementById(id).addEventListener('keydown', function(e){ if(e.key==='Enter'){ run(); } }); });
+        setFields();
+      })();
+      </script>`
+  });
 }
 
 module.exports = { TOOLS, GUIDE, renderToolsHub, renderGuide };
