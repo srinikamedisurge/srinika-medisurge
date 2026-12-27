@@ -138,6 +138,25 @@ const DOCTORS = [
     }
   },
   {
+    id: "dr-janhavi-rai",
+    name: "Dr. Janhavi Rai",
+    role: "Physician & General Practitioner",
+    specialty: "General Medicine & Home Clinical Care",
+    degrees: "M.B.B.S. • Teerthanker Mahaveer University",
+    experience: "Rotatory Internship, Teerthanker Mahaveer Medical College & Hospital, Moradabad (2025-26)",
+    image: "assets/images/dr-janhavi-rai.jpg",
+    bio: "M.B.B.S. graduate of Teerthanker Mahaveer Medical College, Moradabad (2025), who completed her rotatory internship at Teerthanker Mahaveer Medical College & Hospital (2025-26). Provides general medical consultations, clinical assessment, and doorstep and online care for patients across Lucknow.",
+    badges: ["M.B.B.S. • UP Medical Council (Provisional)", "General Physician", "Online & Doorstep"],
+    pricing: "Online & Doorstep Consultation",
+    schemaSpecialty: "General Practice, General Medicine",
+    actions: {
+      call: true,
+      whatsapp: true,
+      onlineConsult: true,
+      doorstepVisit: true
+    }
+  },
+  {
     id: "certified-nursing-officers",
     name: "Certified Clinical Nursing Officers",
     role: "GNM / B.Sc Certified Nursing Staff",

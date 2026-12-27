@@ -781,7 +781,8 @@ const WEBSITE_TEAM = {
   "dr-akash-shrivastav": { name: "Dr. Akash Shrivastav", photo: "/assets/images/dr-akash.jpg", role: "Doctor", qual: "M.B.B.S." },
   "dr-reshmi-r": { name: "Dr. Reshmi R", photo: "/assets/images/dr-reshmi-r.jpg", role: "Doctor", qual: "M.B.B.S." },
   "dr-varun-kumar-singh": { name: "Dr. Varun Kumar Singh", photo: "/assets/images/dr-varun-kumar-singh.jpg", role: "Doctor", qual: "M.B.B.S." },
-  "dr-gauri-verma": { name: "Dr. Gauri Verma", photo: "/assets/images/dr-gauri-verma.jpg", role: "Doctor", qual: "B.H.M.S., M.D. (Repertory)" }
+  "dr-gauri-verma": { name: "Dr. Gauri Verma", photo: "/assets/images/dr-gauri-verma.jpg", role: "Doctor", qual: "B.H.M.S., M.D. (Repertory)" },
+  "dr-janhavi-rai": { name: "Dr. Janhavi Rai", photo: "/assets/images/dr-janhavi-rai.jpg", role: "Doctor", qual: "M.B.B.S." }
 };
 const personKey = n => String(n || "").toLowerCase().replace(/\(.*?\)|\bdr\.?\s*|[^a-z]/g, "");
 function websiteInfo(s) {
