@@ -519,15 +519,46 @@ function renderDietAge() {
         <div><label class="${LABEL}" for="dp-preg">Pregnant or breastfeeding?</label><select id="dp-preg" class="${FIELD}">${opt('no', 'No')}${opt('yes', 'Yes')}</select></div>
       </div>
       <div class="mt-6"><button type="button" id="dp-go" class="${BTN} w-full">Make my diet plan</button></div>
-      <div id="dp-out" class="hidden" role="status" aria-live="polite"></div>
+      <div id="dp-printable">
+        <div id="dp-print-head" class="pb-3 mb-4 border-b-2 border-emerald-600">
+          <p class="text-lg font-extrabold text-slate-900">${CONFIG.brandName}, Lucknow</p>
+          <p class="text-xs text-slate-600">Personal diet plan &bull; Made on <span id="dp-print-date"></span> &bull; ${CONFIG.phoneFormatted} &bull; srinikamedisurge.in</p>
+          <p class="text-xs text-slate-600">1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow - 226002</p>
+        </div>
+        <div id="dp-out" class="hidden" role="status" aria-live="polite"></div>
+        <div id="dp-print-foot" class="mt-6 pt-3 border-t border-slate-300 text-xs text-slate-600">General estimate only, not a prescription. Please check the plan with your doctor or dietitian, especially for children, older adults, pregnancy or any long-term illness.</div>
+      </div>
+      <div id="dp-pdf" class="hidden no-print mt-5">
+        <button type="button" onclick="document.getElementById('dp-print-date').textContent=new Date().toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'});window.print()" class="${BTN} w-full"><i class="fa-solid fa-file-pdf mr-2"></i>Export PDF</button>
+        <p class="text-xs text-slate-500 mt-2 text-center">Choose "Save as PDF" and A4 in the print window.</p>
+      </div>
+      <div id="dp-watermark"><img src="/assets/images/logo.png" alt=""></div>
+      <style>
+        #dp-print-head,#dp-print-foot,#dp-watermark{display:none}
+        @media print{
+          @page{size:A4;margin:12mm}
+          *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+          body *{visibility:hidden!important}
+          #dp-printable,#dp-printable *{visibility:visible!important}
+          html body *:has(#dp-printable){display:block!important}
+          #dp-printable{display:block!important}
+          #dp-printable{position:absolute;left:0;top:0;width:100%;padding:0}
+          #dp-print-head,#dp-print-foot{display:block}
+          #dp-watermark,#dp-watermark *{visibility:visible!important}
+          #dp-watermark{display:block;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:120mm;opacity:.10;z-index:2}
+          #dp-watermark img{width:100%;height:auto}
+          #dp-out{position:relative;z-index:1}
+          #dp-out>div,#dp-out .grid>div,#dp-out li{break-inside:avoid}
+        }
+      </style>
 
       <script>
       (function(){
         var out=document.getElementById('dp-out');
         function v(id){return document.getElementById(id).value;}
         function n(id){return parseFloat(document.getElementById(id).value);}
-        function show(tone,html){out.className='mt-6 rounded-2xl border p-5 '+tone; out.innerHTML=html;}
-        function fail(msg){show('bg-slate-50 border-slate-200 text-slate-700','<p class="text-sm">'+msg+'</p>');}
+        function show(tone,html){out.className='mt-6 rounded-2xl border p-5 '+tone; out.innerHTML=html; document.getElementById('dp-pdf').classList.remove('hidden');}
+        function fail(msg){show('bg-slate-50 border-slate-200 text-slate-700','<p class="text-sm">'+msg+'</p>'); document.getElementById('dp-pdf').classList.add('hidden');}
         function list(items){return '<ul class="list-disc pl-5 space-y-1.5 text-sm mt-2">'+items.map(function(i){return '<li>'+i+'</li>';}).join('')+'</ul>';}
         function card(label,value,sub){return '<div class="bg-white/80 rounded-xl p-3"><p class="text-xs font-bold opacity-70">'+label+'</p><p class="font-extrabold text-base leading-tight mt-1">'+value+'</p>'+(sub?'<p class="text-xs opacity-70 mt-1">'+sub+'</p>':'')+'</div>';}
         function half(x){var r=Math.round(x*2)/2; return r<0.5?0.5:r;}
