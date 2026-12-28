@@ -520,10 +520,13 @@ function renderDietAge() {
       </div>
       <div class="mt-6"><button type="button" id="dp-go" class="${BTN} w-full">Make my diet plan</button></div>
       <div id="dp-printable">
-        <div id="dp-print-head" class="pb-3 mb-4 border-b-2 border-emerald-600">
-          <p class="text-lg font-extrabold text-slate-900">${CONFIG.brandName}, Lucknow</p>
-          <p class="text-xs text-slate-600">Personal diet plan &bull; Made on <span id="dp-print-date"></span> &bull; ${CONFIG.phoneFormatted} &bull; srinikamedisurge.in</p>
-          <p class="text-xs text-slate-600">1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow - 226002</p>
+        <div id="dp-print-head" class="pb-3 mb-4 border-b-2 border-emerald-600 flex items-center gap-3">
+          <div style="width:17mm;height:17mm;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:.3mm solid #bae6fd"><img src="/assets/images/logo.png" alt="Srinika Medisurge logo" style="width:13mm;height:13mm;object-fit:contain"></div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900">${CONFIG.brandName}, Lucknow</p>
+            <p class="text-xs text-slate-600">Personal diet plan &bull; Made on <span id="dp-print-date"></span> &bull; ${CONFIG.phoneFormatted} &bull; srinikamedisurge.in</p>
+            <p class="text-xs text-slate-600">1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow - 226002</p>
+          </div>
         </div>
         <div id="dp-out" class="hidden" role="status" aria-live="polite"></div>
         <div id="dp-print-foot" class="mt-6 pt-3 border-t border-slate-300 text-xs text-slate-600">General estimate only, not a prescription. Please check the plan with your doctor or dietitian, especially for children, older adults, pregnancy or any long-term illness.</div>
@@ -533,18 +536,18 @@ function renderDietAge() {
         <p class="text-xs text-slate-500 mt-2 text-center">Choose "Save as PDF" and A4 in the print window.</p>
       </div>
       <div id="dp-watermark"><img src="/assets/images/logo.png" alt=""></div>
+      <div id="dp-frame"></div>
       <style>
-        #dp-print-head,#dp-print-foot,#dp-watermark{display:none}
+        #dp-print-head,#dp-print-foot,#dp-watermark,#dp-frame{display:none}
         @media print{
           @page{size:A4;margin:12mm}
           *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
-          body *{visibility:hidden!important}
-          #dp-printable,#dp-printable *{visibility:visible!important}
-          html body *:has(#dp-printable){display:block!important}
-          #dp-printable{display:block!important}
-          #dp-printable{position:absolute;left:0;top:0;width:100%;padding:0}
+          body *:not(:has(#dp-printable)):not(#dp-printable):not(#dp-printable *):not(#dp-watermark):not(#dp-watermark *):not(#dp-frame){display:none!important}
+          html body *:has(#dp-printable){display:block!important;position:static!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+          #dp-printable{display:block!important;position:static!important;margin:0!important;padding:5mm!important;width:auto!important}
           #dp-print-head,#dp-print-foot{display:block}
-          #dp-watermark,#dp-watermark *{visibility:visible!important}
+          #dp-frame{display:block!important;position:fixed;top:0;left:0;right:0;bottom:0;border:.6mm solid #0c4a6e;border-radius:2mm;z-index:3;pointer-events:none}
+          #dp-watermark{display:block!important}
           #dp-watermark{display:block;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:120mm;opacity:.10;z-index:2}
           #dp-watermark img{width:100%;height:auto}
           #dp-out{position:relative;z-index:1}
