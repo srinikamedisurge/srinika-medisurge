@@ -328,7 +328,7 @@ function renderMasterLayout({
         </span>
         <span class="text-slate-200 text-xs hidden md:inline">Doorstep Medical & Nursing Care in Gomti Nagar & Lucknow</span>
         <a href="${CONFIG.socialLinks.googleMaps}" target="_blank" rel="noopener noreferrer" class="hidden xl:inline-flex items-center text-slate-300 hover:text-white transition ml-2" title="View on Google Maps">
-          <i class="fa-solid fa-location-dot text-emerald-400 mr-1"></i> Kaushal Puri Rd, Khargapur, Gomti Nagar
+          <i class="fa-solid fa-location-dot text-emerald-400 mr-1"></i> 1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir
         </a>
       </div>
 
@@ -621,7 +621,7 @@ function renderMasterLayout({
           <strong class="text-slate-300">Medical Disclaimer:</strong> For life-threatening trauma requiring immediate surgical operation or ICU ventilation, please call national emergency <strong>108</strong> or visit nearest tertiary hospital.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-slate-800/80">
-          <p class="text-slate-400">© 2026 Srinika Medisurge. All rights reserved. Guided by Dr. Piyush Saxena, Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010.</p>
+          <p class="text-slate-400">© 2026 Srinika Medisurge. All rights reserved. Guided by Dr. Piyush Saxena, 1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow, UP 226002.</p>
           <div class="flex items-center gap-4 text-xs font-medium">
             <a href="/privacy-policy/" class="text-slate-300 hover:text-white transition">Privacy</a>
             <a href="/terms-and-conditions/" class="text-slate-300 hover:text-white transition">Terms</a>

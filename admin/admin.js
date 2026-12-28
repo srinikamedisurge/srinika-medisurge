@@ -957,7 +957,7 @@ function drawIdCard() {
           </div>
           <div class="sign"><span>Issued: <b>${esc(dmy(idc.issued))}</b></span><span class="line">Authorised Signatory</span></div>
         </div>
-        <div class="addr"><b>If found, please return to:</b><br>Kaushal Puri Rd, Khargapur, Gomti Nagar,<br>Lucknow, UP 226010 · srinikamedisurge.in</div>
+        <div class="addr"><b>If found, please return to:</b><br>1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir,<br>Lucknow, UP 226002 · srinikamedisurge.in</div>
       </div></div>`;
   if (window.QRCode) {
     new QRCode($("idc-qr"), {

@@ -1,7 +1,7 @@
 /**
  * Srinika Medisurge - Modern Healthcare Web Platform
  * Lead Doctor: Dr. Piyush Saxena
- * Location: Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010
+ * Location: 1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow, UP 226002
  * Main Helpline: +91 96530 01359 | Dr. Piyush: +91 8931985484 | WhatsApp: wa.me/919653001359
  */
 
@@ -12,7 +12,7 @@ const CLINIC_INFO = {
   phone: "9653001359",
   phoneDisplay: "+91 96530 01359",
   phoneTel: "+919653001359",
-  address: "Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010",
+  address: "1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow, UP 226002",
   taglines: [
     "All types of care, every step we share",
     "Strong Bonds. Lifelong Care."

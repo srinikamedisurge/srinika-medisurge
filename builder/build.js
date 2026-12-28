@@ -324,7 +324,7 @@ AREAS.forEach(area => {
           "streetAddress": CONFIG.address.street,
           "addressLocality": "Lucknow",
           "addressRegion": "Uttar Pradesh",
-          "postalCode": "226010",
+          "postalCode": "226002",
           "addressCountry": "IN"
         },
         "areaServed": {

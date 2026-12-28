@@ -43,7 +43,7 @@ function renderAboutPage() {
               </p>
               
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Headquartered at Kaushal Puri Rd, Khargapur, Gomti Nagar, Srinika Medisurge brings hospital-standard sterilization, licensed medical oversight, and experienced clinical officers directly to the bedside of elderly, paralyzed, and post-operative patients.
+                Headquartered at 1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Srinika Medisurge brings hospital-standard sterilization, licensed medical oversight, and experienced clinical officers directly to the bedside of elderly, paralyzed, and post-operative patients.
               </p>
 
               <div class="pt-2 flex flex-wrap gap-3">

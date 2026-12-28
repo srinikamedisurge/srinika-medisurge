@@ -8,8 +8,8 @@ const AREAS = [
     badge: "Immediate Available • HQ Hub",
     metaTitle: "Home Nursing in Gomti Nagar Lucknow | Doorstep Healthcare",
     metaDescription: "15-25 min doorstep nursing & doctor visits in Gomti Nagar, Lucknow by Dr. Piyush Saxena. Catheterization, IV drips, wound dressing & elder care. Call +91 96530 01359.",
-    intro: "Gomti Nagar is the central headquarters and primary dispatch hub for Srinika Medisurge (located right at Kaushal Puri Rd, Khargapur). Families across Vipul Khand, Vishal Khand, Vijay Khand, Viram Khand, Vikas Khand, and Vivek Khand enjoy our fastest doorstep response time of 15 to 25 minutes for home nursing, urgent catheter changes, IV fluid drips, surgical wound dressings, and doctor visits.",
-    landmarks: "Vipul Khand, Vishal Khand, Patrakarpuram, Manoj Pandey Chowk, Mithaiwala Chauraha, Khargapur, Kaushal Puri Rd",
+    intro: "Srinika Medisurge dispatches from its clinic at 1st Floor, Nand Tower, Arjunganj, Sultanpur Road, serving Gomti Nagar and nearby areas. Families across Vipul Khand, Vishal Khand, Vijay Khand, Viram Khand, Vikas Khand, and Vivek Khand enjoy our fastest doorstep response time of 15 to 25 minutes for home nursing, urgent catheter changes, IV fluid drips, surgical wound dressings, and doctor visits.",
+    landmarks: "Vipul Khand, Vishal Khand, Patrakarpuram, Manoj Pandey Chowk, Mithaiwala Chauraha, Arjunganj, Sultanpur Road",
     highlights: [
       "Fastest 15-25 minute doorstep clinical arrival across all Khands.",
       "Direct oversight by Dr. Piyush Saxena from our Gomti Nagar headquarters.",
@@ -19,7 +19,7 @@ const AREAS = [
     faqs: [
       {
         q: "How fast can a nurse reach my home in Gomti Nagar?",
-        a: "Because our clinical dispatch hub is located in Khargapur, Gomti Nagar, our certified nursing staff typically arrives at your doorstep within 15 to 25 minutes of your booking confirmation."
+        a: "Because our clinical dispatch hub is located in Arjunganj, Sultanpur Road, our certified nursing staff typically arrives at your doorstep within 15 to 25 minutes of your booking confirmation."
       },
       {
         q: "Are services available in all Khands of Gomti Nagar?",
@@ -59,7 +59,7 @@ const AREAS = [
       },
       {
         q: "How quickly can an IV drip or injection nurse reach Gomti Nagar Extension?",
-        a: "Our typical response time to Gomti Nagar Extension is 20 to 30 minutes from our nearby Khargapur dispatch base."
+        a: "Our typical response time to Gomti Nagar Extension is 20 to 30 minutes from our nearby Arjunganj dispatch base."
       },
       {
         q: "Can you provide medical equipment like oxygen concentrators or BiPAP in Extension?",

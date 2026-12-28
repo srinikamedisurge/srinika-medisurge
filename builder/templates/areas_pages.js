@@ -32,7 +32,7 @@ function renderAreasOverview() {
           Doorstep Healthcare & Home Nursing Across Lucknow
         </h1>
         <p class="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
-          From our primary hub in Khargapur, Gomti Nagar, Srinika Medisurge dispatches certified nursing officers and specialist doctors across every sector of Lucknow. Select your locality below to see response times and services.
+          From our primary hub in Arjunganj, Sultanpur Road, Srinika Medisurge dispatches certified nursing officers and specialist doctors across every sector of Lucknow. Select your locality below to see response times and services.
         </p>
 
         <!-- Area Search Bar -->
@@ -230,7 +230,7 @@ function renderAreaDetailPage(area) {
         <!-- Local Hub Map / Address Box -->
         <div class="p-6 bg-slate-50 rounded-3xl border border-slate-200 flex flex-col md:flex-row items-center justify-between gap-6">
           <div class="space-y-2">
-            <h3 class="font-bold text-slate-900 text-base">Direct Dispatch from Gomti Nagar HQ</h3>
+            <h3 class="font-bold text-slate-900 text-base">Direct Dispatch from Arjunganj HQ</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
               ${CONFIG.address.full}
             </p>

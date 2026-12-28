@@ -167,7 +167,7 @@ function renderContactPage() {
             <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
               <div class="flex items-center justify-between">
                 <span class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
-                  <i class="fa-solid fa-map-location-dot text-emerald-600"></i> Location Map: Khargapur, Gomti Nagar
+                  <i class="fa-solid fa-map-location-dot text-emerald-600"></i> Location Map: Arjunganj, Sultanpur Road
                 </span>
                 <a href="${CONFIG.socialLinks.googleMaps}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-sky-600 hover:underline">
                   Open in Google Maps App →
@@ -175,7 +175,7 @@ function renderContactPage() {
               </div>
               <div class="w-full h-64 sm:h-80 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.887884179611!2d80.9462!3d26.8467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDUwJzQ4LjEiTiA4MMKwNTYnNDYuMyJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" 
+                  src="https://maps.google.com/maps?q=26.8075133,80.9902577&z=17&output=embed" 
                   width="100%" 
                   height="100%" 
                   style="border:0;" 

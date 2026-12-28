@@ -149,7 +149,7 @@ function renderHomePage() {
                   </div>
                   <p class="text-2xl font-bold font-heading">Dr. Piyush Saxena</p>
                   <p class="text-xs text-slate-200">Founder • Srinika Medisurge</p>
-                  <p class="text-[11px] text-slate-300 pt-0.5">Kaushal Puri Rd, Khargapur, Gomti Nagar HQ</p>
+                  <p class="text-[11px] text-slate-300 pt-0.5">Arjunganj HQ, Sultanpur Road</p>
                 </div>
               </div>
             </div>

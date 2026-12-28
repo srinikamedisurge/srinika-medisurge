@@ -14,8 +14,8 @@ This checklist details the manual verification, directory citations, and optimiz
     - **Medical clinic**
     - **Emergency medical service**
 - [ ] **Address & Pin Location**:
-  - Address: `Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, Uttar Pradesh 226010`
-  - Latitude: `26.8467`, Longitude: `80.9462`
+  - Address: `1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow, Uttar Pradesh 226002`
+  - Latitude: `26.8075`, Longitude: `80.9903`
   - Ensure the map pin sits directly on the clinic location.
 - [ ] **Service Areas in GBP**:
   Add specific Lucknow localities:
@@ -57,7 +57,7 @@ This checklist details the manual verification, directory citations, and optimiz
 ## 2. NAP Consistency Across Key Indian Healthcare Directories
 Ensure your **Name, Address, and Phone (NAP)** match **character-for-character** on all platforms:
 - **Business Name**: Srinika Medisurge
-- **Address**: Kaushal Puri Rd, Khargapur, Gomti Nagar, Lucknow, UP 226010
+- **Address**: 1st Floor, Nand Tower, Arjunganj, Sultanpur Road, Near Hanuman Mandir, Lucknow, UP 226002
 - **Phone**: +91 96530 01359 (WhatsApp: +91 96530 01359)
 
 Create and verify business profiles on:

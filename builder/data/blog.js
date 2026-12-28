@@ -532,7 +532,7 @@ const BLOG_POSTS = [
       },
       {
         q: "How fast can a nurse reach my house in Gomti Nagar?",
-        a: "Our dispatch hub is in Khargapur, Gomti Nagar. A nurse typically reaches residences in Gomti Nagar and Vibhuti Khand within 15 to 25 minutes."
+        a: "Our dispatch hub is in Arjunganj, Sultanpur Road. A nurse typically reaches residences in Gomti Nagar and Vibhuti Khand within 15 to 25 minutes."
       },
       {
         q: "Do you provide female nurses for female patients?",
